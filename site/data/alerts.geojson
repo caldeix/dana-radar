@@ -1,6 +1,6 @@
 {
  "type": "FeatureCollection",
- "updated_at": "2026-12-18T06:28:56Z",
+ "updated_at": "2026-12-18T13:26:51Z",
  "source": "AEMET - Plan Meteoalerta",
  "features": [
   {
@@ -433,7 +433,7 @@
   },
   {
    "type": "Feature",
-   "id": "2.49.0.0.724.0.ES.20261217103326.711501COCO19111797503606#0",
+   "id": "2.49.0.0.724.0.ES.20261218102741.711501COCO19111797589661#0",
    "properties": {
     "nivel": "naranja",
     "codigo": "CO",
@@ -695,7 +695,7 @@
   },
   {
    "type": "Feature",
-   "id": "2.49.0.0.724.0.ES.20261217103326.711502COCO19111797503606#0",
+   "id": "2.49.0.0.724.0.ES.20261218102741.711502COCO19111797589661#0",
    "properties": {
     "nivel": "naranja",
     "codigo": "CO",
@@ -861,7 +861,7 @@
   },
   {
    "type": "Feature",
-   "id": "2.49.0.0.724.0.ES.20261217103326.712701COCO19141797503606#0",
+   "id": "2.49.0.0.724.0.ES.20261218104004.712701COCO19141797590404#0",
    "properties": {
     "nivel": "naranja",
     "codigo": "CO",
@@ -871,7 +871,7 @@
     "fin": "2026-12-19T13:59:59Z",
     "descripcion": "En torno a Bares y mar adentro, viento del oeste de 62 a 74 km/h (fuerza 8). Mar combinada del noroeste de 5 a 6 m aumentando a 7 a 8 m.",
     "instrucciones": "Esté preparado. Tome precauciones y manténgase informado de la predicción meteorológica más actualizada. Se pueden producir daños graves a personas y bienes, especialmente a aquellos vulnerables o en zonas expuestas al fenómeno.",
-    "probabilidad": "40%-70%"
+    "probabilidad": "mayor 70%"
    },
    "geometry": {
     "type": "Polygon",
@@ -991,7 +991,7 @@
   },
   {
    "type": "Feature",
-   "id": "2.49.0.0.724.0.ES.20261217103326.713603COCO19141797503606#0",
+   "id": "2.49.0.0.724.0.ES.20261218104004.713603COCO19141797590404#0",
    "properties": {
     "nivel": "naranja",
     "codigo": "CO",
@@ -1001,7 +1001,7 @@
     "fin": "2026-12-19T13:59:59Z",
     "descripcion": "Temporalmente viento del oeste de 62 a 74 km/h (fuerza 8). Mar combinada del noroeste de 5 a 6 m aumentando a 7 a 8 m.",
     "instrucciones": "Esté preparado. Tome precauciones y manténgase informado de la predicción meteorológica más actualizada. Se pueden producir daños graves a personas y bienes, especialmente a aquellos vulnerables o en zonas expuestas al fenómeno.",
-    "probabilidad": "40%-70%"
+    "probabilidad": "mayor 70%"
    },
    "geometry": {
     "type": "Polygon",
@@ -1065,7 +1065,7 @@
   },
   {
    "type": "Feature",
-   "id": "2.49.0.0.724.0.ES.20261217103326.713601COCO19141797503606#0",
+   "id": "2.49.0.0.724.0.ES.20261218104004.713601COCO19141797590404#0",
    "properties": {
     "nivel": "naranja",
     "codigo": "CO",
@@ -1075,7 +1075,7 @@
     "fin": "2026-12-19T13:59:59Z",
     "descripcion": "Temporalmente viento del oeste de 62 a 74 km/h (fuerza 8). Mar combinada del noroeste de 5 a 6 m aumentando a 7 a 8 m.",
     "instrucciones": "Esté preparado. Tome precauciones y manténgase informado de la predicción meteorológica más actualizada. Se pueden producir daños graves a personas y bienes, especialmente a aquellos vulnerables o en zonas expuestas al fenómeno.",
-    "probabilidad": "40%-70%"
+    "probabilidad": "mayor 70%"
    },
    "geometry": {
     "type": "Polygon",
@@ -1259,7 +1259,7 @@
   },
   {
    "type": "Feature",
-   "id": "2.49.0.0.724.0.ES.20261217103326.711504COCO19141797503606#0",
+   "id": "2.49.0.0.724.0.ES.20261218104004.711504COCO19141797590404#0",
    "properties": {
     "nivel": "naranja",
     "codigo": "CO",
@@ -1269,7 +1269,7 @@
     "fin": "2026-12-19T13:59:59Z",
     "descripcion": "Temporalmente viento del oeste de 62 a 74 km/h (fuerza 8). Mar combinada del noroeste de 5 a 6 m aumentando a 7 a 8 m.",
     "instrucciones": "Esté preparado. Tome precauciones y manténgase informado de la predicción meteorológica más actualizada. Se pueden producir daños graves a personas y bienes, especialmente a aquellos vulnerables o en zonas expuestas al fenómeno.",
-    "probabilidad": "40%-70%"
+    "probabilidad": "mayor 70%"
    },
    "geometry": {
     "type": "Polygon",
@@ -1413,7 +1413,7 @@
   },
   {
    "type": "Feature",
-   "id": "2.49.0.0.724.0.ES.20261217103326.633301COCO19171797503606#0",
+   "id": "2.49.0.0.724.0.ES.20261218104004.633301COCO19171797590404#0",
    "properties": {
     "nivel": "naranja",
     "codigo": "CO",
@@ -1423,7 +1423,7 @@
     "fin": "2026-12-19T16:59:59Z",
     "descripcion": "Mar adentro, viento del oeste o suroeste de 62 a 74 km/h (fuerza 8). Mar combinada del noroeste de 5 a 6 m aumentando a 6 a 8 m.",
     "instrucciones": "Esté preparado. Tome precauciones y manténgase informado de la predicción meteorológica más actualizada. Se pueden producir daños graves a personas y bienes, especialmente a aquellos vulnerables o en zonas expuestas al fenómeno.",
-    "probabilidad": "40%-70%"
+    "probabilidad": "mayor 70%"
    },
    "geometry": {
     "type": "Polygon",
@@ -1543,7 +1543,7 @@
   },
   {
    "type": "Feature",
-   "id": "2.49.0.0.724.0.ES.20261217103326.633302COCO19171797503606#0",
+   "id": "2.49.0.0.724.0.ES.20261218104004.633302COCO19171797590404#0",
    "properties": {
     "nivel": "naranja",
     "codigo": "CO",
@@ -1553,7 +1553,7 @@
     "fin": "2026-12-19T16:59:59Z",
     "descripcion": "Mar adentro, viento del oeste o suroeste de 62 a 74 km/h (fuerza 8). Mar combinada del noroeste de 5 a 6 m aumentando a 6 a 8 m.",
     "instrucciones": "Esté preparado. Tome precauciones y manténgase informado de la predicción meteorológica más actualizada. Se pueden producir daños graves a personas y bienes, especialmente a aquellos vulnerables o en zonas expuestas al fenómeno.",
-    "probabilidad": "40%-70%"
+    "probabilidad": "mayor 70%"
    },
    "geometry": {
     "type": "Polygon",
@@ -1713,7 +1713,7 @@
   },
   {
    "type": "Feature",
-   "id": "2.49.0.0.724.0.ES.20261217103326.754801COCO19231797503606#0",
+   "id": "2.49.0.0.724.0.ES.20261218104136.754801COCO19231797590496#0",
    "properties": {
     "nivel": "naranja",
     "codigo": "CO",
@@ -1723,7 +1723,7 @@
     "fin": "2026-12-19T22:59:59Z",
     "descripcion": "Mar adentro, viento del oeste o suroeste de 62 a 74 km/h (fuerza 8). Mar combinada del noroeste de 5 a 6 m aumentando a 6 a 8 m.",
     "instrucciones": "Esté preparado. Tome precauciones y manténgase informado de la predicción meteorológica más actualizada. Se pueden producir daños graves a personas y bienes, especialmente a aquellos vulnerables o en zonas expuestas al fenómeno.",
-    "probabilidad": "40%-70%"
+    "probabilidad": "mayor 70%"
    },
    "geometry": {
     "type": "Polygon",
@@ -1851,7 +1851,7 @@
   },
   {
    "type": "Feature",
-   "id": "2.49.0.0.724.0.ES.20261217103326.663901COCO19201797503606#0",
+   "id": "2.49.0.0.724.0.ES.20261218104136.663901COCO19201797590496#0",
    "properties": {
     "nivel": "naranja",
     "codigo": "CO",
@@ -1861,7 +1861,7 @@
     "fin": "2026-12-19T19:59:59Z",
     "descripcion": "Viento del oeste o suroeste de 62 a 74 km/h (fuerza 8). Mar combinada del noroeste de 5 a 6 m aumentando a 6 a 8 m.",
     "instrucciones": "Esté preparado. Tome precauciones y manténgase informado de la predicción meteorológica más actualizada. Se pueden producir daños graves a personas y bienes, especialmente a aquellos vulnerables o en zonas expuestas al fenómeno.",
-    "probabilidad": "40%-70%"
+    "probabilidad": "mayor 70%"
    },
    "geometry": {
     "type": "Polygon",
@@ -2037,7 +2037,7 @@
   },
   {
    "type": "Feature",
-   "id": "2.49.0.0.724.0.ES.20261217103326.711501COCO19231797503606#0",
+   "id": "2.49.0.0.724.0.ES.20261218102741.711501COCO19231797589661#0",
    "properties": {
     "nivel": "rojo",
     "codigo": "CO",
@@ -2299,7 +2299,7 @@
   },
   {
    "type": "Feature",
-   "id": "2.49.0.0.724.0.ES.20261217103326.711502COCO19231797503606#0",
+   "id": "2.49.0.0.724.0.ES.20261218102741.711502COCO19231797589661#0",
    "properties": {
     "nivel": "rojo",
     "codigo": "CO",
@@ -2465,7 +2465,7 @@
   },
   {
    "type": "Feature",
-   "id": "2.49.0.0.724.0.ES.20261217103326.712701COCO19231797503606#0",
+   "id": "2.49.0.0.724.0.ES.20261218102741.712701COCO19231797589661#0",
    "properties": {
     "nivel": "rojo",
     "codigo": "CO",
@@ -2595,7 +2595,7 @@
   },
   {
    "type": "Feature",
-   "id": "2.49.0.0.724.0.ES.20261217103326.752001COCO19231797503606#0",
+   "id": "2.49.0.0.724.0.ES.20261218104136.752001COCO19231797590496#0",
    "properties": {
     "nivel": "naranja",
     "codigo": "CO",
@@ -2605,7 +2605,7 @@
     "fin": "2026-12-19T22:59:59Z",
     "descripcion": "Mar adentro, viento del oeste o suroeste de 62 a 74 km/h (fuerza 8). Mar combinada del noroeste de 5 a 6 m aumentando a 6 a 8 m.",
     "instrucciones": "Esté preparado. Tome precauciones y manténgase informado de la predicción meteorológica más actualizada. Se pueden producir daños graves a personas y bienes, especialmente a aquellos vulnerables o en zonas expuestas al fenómeno.",
-    "probabilidad": "40%-70%"
+    "probabilidad": "mayor 70%"
    },
    "geometry": {
     "type": "Polygon",
@@ -2709,7 +2709,7 @@
   },
   {
    "type": "Feature",
-   "id": "2.49.0.0.724.0.ES.20261217103326.713603COCO19231797503606#0",
+   "id": "2.49.0.0.724.0.ES.20261218102741.713603COCO19231797589661#0",
    "properties": {
     "nivel": "rojo",
     "codigo": "CO",
@@ -2783,7 +2783,7 @@
   },
   {
    "type": "Feature",
-   "id": "2.49.0.0.724.0.ES.20261217103326.713601COCO19231797503606#0",
+   "id": "2.49.0.0.724.0.ES.20261218102741.713601COCO19231797589661#0",
    "properties": {
     "nivel": "rojo",
     "codigo": "CO",
@@ -2977,7 +2977,7 @@
   },
   {
    "type": "Feature",
-   "id": "2.49.0.0.724.0.ES.20261217103326.711504COCO19231797503606#0",
+   "id": "2.49.0.0.724.0.ES.20261218102741.711504COCO19231797589661#0",
    "properties": {
     "nivel": "rojo",
     "codigo": "CO",
@@ -3131,7 +3131,7 @@
   },
   {
    "type": "Feature",
-   "id": "2.49.0.0.724.0.ES.20261217103326.633301COCO19231797503606#0",
+   "id": "2.49.0.0.724.0.ES.20261218102741.633301COCO19231797589661#0",
    "properties": {
     "nivel": "rojo",
     "codigo": "CO",
@@ -3261,7 +3261,7 @@
   },
   {
    "type": "Feature",
-   "id": "2.49.0.0.724.0.ES.20261217103326.633302COCO19231797503606#0",
+   "id": "2.49.0.0.724.0.ES.20261218102741.633302COCO19231797589661#0",
    "properties": {
     "nivel": "rojo",
     "codigo": "CO",
@@ -3431,7 +3431,7 @@
   },
   {
    "type": "Feature",
-   "id": "2.49.0.0.724.0.ES.20261217103326.663901COCO19231797503606#0",
+   "id": "2.49.0.0.724.0.ES.20261218104136.663901COCO19231797590496#0",
    "properties": {
     "nivel": "rojo",
     "codigo": "CO",
@@ -3617,7 +3617,7 @@
   },
   {
    "type": "Feature",
-   "id": "2.49.0.0.724.0.ES.20261217225001.712701COCO20101797547801#0",
+   "id": "2.49.0.0.724.0.ES.20261218104423.712701COCO20101797590663#0",
    "properties": {
     "nivel": "rojo",
     "codigo": "CO",
@@ -3747,7 +3747,7 @@
   },
   {
    "type": "Feature",
-   "id": "2.49.0.0.724.0.ES.20261217225001.754801COCO20171797547801#0",
+   "id": "2.49.0.0.724.0.ES.20261218104423.754801COCO20171797590663#0",
    "properties": {
     "nivel": "rojo",
     "codigo": "CO",
@@ -3885,7 +3885,129 @@
   },
   {
    "type": "Feature",
-   "id": "2.49.0.0.724.0.ES.20261217225001.752001COCO20171797547801#0",
+   "id": "2.49.0.0.724.0.ES.20261218104423.611804COCO20091797590663#0",
+   "properties": {
+    "nivel": "naranja",
+    "codigo": "CO",
+    "fenomeno": "Costeros",
+    "zona": "Costa - Costa granadina",
+    "inicio": "2026-12-19T23:00:00Z",
+    "fin": "2026-12-20T08:59:59Z",
+    "descripcion": "Viento del oeste de 60 a 70 km/h (fuerza 8) con olas de 3 a 4 m.",
+    "instrucciones": "Esté preparado. Tome precauciones y manténgase informado de la predicción meteorológica más actualizada. Se pueden producir daños graves a personas y bienes, especialmente a aquellos vulnerables o en zonas expuestas al fenómeno.",
+    "probabilidad": "40%-70%"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -3.11,
+       36.42
+      ],
+      [
+       -3.16,
+       36.42
+      ],
+      [
+       -3.25,
+       36.39
+      ],
+      [
+       -3.33,
+       36.37
+      ],
+      [
+       -3.41,
+       36.36
+      ],
+      [
+       -3.49,
+       36.37
+      ],
+      [
+       -3.76,
+       36.4
+      ],
+      [
+       -3.78,
+       36.7
+      ],
+      [
+       -3.78,
+       36.74
+      ],
+      [
+       -3.73,
+       36.73
+      ],
+      [
+       -3.68,
+       36.73
+      ],
+      [
+       -3.66,
+       36.75
+      ],
+      [
+       -3.6,
+       36.74
+      ],
+      [
+       -3.55,
+       36.72
+      ],
+      [
+       -3.51,
+       36.72
+      ],
+      [
+       -3.48,
+       36.7
+      ],
+      [
+       -3.42,
+       36.69
+      ],
+      [
+       -3.39,
+       36.71
+      ],
+      [
+       -3.34,
+       36.74
+      ],
+      [
+       -3.3,
+       36.74
+      ],
+      [
+       -3.25,
+       36.76
+      ],
+      [
+       -3.14,
+       36.75
+      ],
+      [
+       -3.13,
+       36.75
+      ],
+      [
+       -3.12,
+       36.5
+      ],
+      [
+       -3.11,
+       36.42
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "2.49.0.0.724.0.ES.20261218104423.752001COCO20171797590663#0",
    "properties": {
     "nivel": "rojo",
     "codigo": "CO",
@@ -3999,7 +4121,7 @@
   },
   {
    "type": "Feature",
-   "id": "2.49.0.0.724.0.ES.20261217225001.663901COCO20141797547801#0",
+   "id": "2.49.0.0.724.0.ES.20261218104423.663901COCO20141797590663#0",
    "properties": {
     "nivel": "rojo",
     "codigo": "CO",
@@ -4185,7 +4307,7 @@
   },
   {
    "type": "Feature",
-   "id": "2.49.0.0.724.0.ES.20261217225001.633301COCO20111797547801#0",
+   "id": "2.49.0.0.724.0.ES.20261218104423.633301COCO20111797590663#0",
    "properties": {
     "nivel": "rojo",
     "codigo": "CO",
@@ -4315,7 +4437,7 @@
   },
   {
    "type": "Feature",
-   "id": "2.49.0.0.724.0.ES.20261217225001.633302COCO20111797547801#0",
+   "id": "2.49.0.0.724.0.ES.20261218104423.633302COCO20111797590663#0",
    "properties": {
     "nivel": "rojo",
     "codigo": "CO",
@@ -4485,7 +4607,7 @@
   },
   {
    "type": "Feature",
-   "id": "2.49.0.0.724.0.ES.20261217225001.795201COCO20231797547801#0",
+   "id": "2.49.0.0.724.0.ES.20261218104423.795201COCO20231797590663#0",
    "properties": {
     "nivel": "naranja",
     "codigo": "CO",
@@ -4671,7 +4793,7 @@
   },
   {
    "type": "Feature",
-   "id": "2.49.0.0.724.0.ES.20261217225001.713603COCO20091797547801#0",
+   "id": "2.49.0.0.724.0.ES.20261218104423.713603COCO20091797590663#0",
    "properties": {
     "nivel": "rojo",
     "codigo": "CO",
@@ -4745,7 +4867,7 @@
   },
   {
    "type": "Feature",
-   "id": "2.49.0.0.724.0.ES.20261217225001.711501COCO20151797547801#0",
+   "id": "2.49.0.0.724.0.ES.20261218104423.711501COCO20151797590663#0",
    "properties": {
     "nivel": "rojo",
     "codigo": "CO",
@@ -5007,7 +5129,7 @@
   },
   {
    "type": "Feature",
-   "id": "2.49.0.0.724.0.ES.20261217225001.711502COCO20151797547801#0",
+   "id": "2.49.0.0.724.0.ES.20261218104423.711502COCO20151797590663#0",
    "properties": {
     "nivel": "rojo",
     "codigo": "CO",
@@ -5173,7 +5295,7 @@
   },
   {
    "type": "Feature",
-   "id": "2.49.0.0.724.0.ES.20261217225001.610403COCO20091797547801#0",
+   "id": "2.49.0.0.724.0.ES.20261218104423.610403COCO20091797590663#0",
    "properties": {
     "nivel": "naranja",
     "codigo": "CO",
@@ -5323,7 +5445,7 @@
   },
   {
    "type": "Feature",
-   "id": "2.49.0.0.724.0.ES.20261217225001.713601COCO20091797547801#0",
+   "id": "2.49.0.0.724.0.ES.20261218104423.713601COCO20091797590663#0",
    "properties": {
     "nivel": "rojo",
     "codigo": "CO",
@@ -5517,7 +5639,7 @@
   },
   {
    "type": "Feature",
-   "id": "2.49.0.0.724.0.ES.20261217225001.711504COCO20091797547801#0",
+   "id": "2.49.0.0.724.0.ES.20261218104423.711504COCO20091797590663#0",
    "properties": {
     "nivel": "rojo",
     "codigo": "CO",
@@ -5671,7 +5793,7 @@
   },
   {
    "type": "Feature",
-   "id": "2.49.0.0.724.0.ES.20261217225001.713603COCO20231797547801#0",
+   "id": "2.49.0.0.724.0.ES.20261218104423.713603COCO20231797590663#0",
    "properties": {
     "nivel": "naranja",
     "codigo": "CO",
@@ -5681,7 +5803,7 @@
     "fin": "2026-12-20T22:59:59Z",
     "descripcion": "Mar combinada del noroeste de 6 a 8 m.",
     "instrucciones": "Esté preparado. Tome precauciones y manténgase informado de la predicción meteorológica más actualizada. Se pueden producir daños graves a personas y bienes, especialmente a aquellos vulnerables o en zonas expuestas al fenómeno.",
-    "probabilidad": "40%-70%"
+    "probabilidad": "mayor 70%"
    },
    "geometry": {
     "type": "Polygon",
@@ -5745,7 +5867,7 @@
   },
   {
    "type": "Feature",
-   "id": "2.49.0.0.724.0.ES.20261217225001.713601COCO20231797547801#0",
+   "id": "2.49.0.0.724.0.ES.20261218104423.713601COCO20231797590663#0",
    "properties": {
     "nivel": "naranja",
     "codigo": "CO",
@@ -5755,7 +5877,7 @@
     "fin": "2026-12-20T22:59:59Z",
     "descripcion": "Mar combinada del noroeste de 6 a 8 m.",
     "instrucciones": "Esté preparado. Tome precauciones y manténgase informado de la predicción meteorológica más actualizada. Se pueden producir daños graves a personas y bienes, especialmente a aquellos vulnerables o en zonas expuestas al fenómeno.",
-    "probabilidad": "40%-70%"
+    "probabilidad": "mayor 70%"
    },
    "geometry": {
     "type": "Polygon",
@@ -5939,7 +6061,7 @@
   },
   {
    "type": "Feature",
-   "id": "2.49.0.0.724.0.ES.20261217225001.711504COCO20231797547801#0",
+   "id": "2.49.0.0.724.0.ES.20261218104423.711504COCO20231797590663#0",
    "properties": {
     "nivel": "naranja",
     "codigo": "CO",
@@ -5949,7 +6071,7 @@
     "fin": "2026-12-20T22:59:59Z",
     "descripcion": "Mar combinada del noroeste de 6 a 8 m.",
     "instrucciones": "Esté preparado. Tome precauciones y manténgase informado de la predicción meteorológica más actualizada. Se pueden producir daños graves a personas y bienes, especialmente a aquellos vulnerables o en zonas expuestas al fenómeno.",
-    "probabilidad": "40%-70%"
+    "probabilidad": "mayor 70%"
    },
    "geometry": {
     "type": "Polygon",
@@ -6093,7 +6215,7 @@
   },
   {
    "type": "Feature",
-   "id": "2.49.0.0.724.0.ES.20261217225001.712701COCO20231797547801#0",
+   "id": "2.49.0.0.724.0.ES.20261218104423.712701COCO20231797590663#0",
    "properties": {
     "nivel": "naranja",
     "codigo": "CO",
@@ -6103,7 +6225,7 @@
     "fin": "2026-12-20T22:59:59Z",
     "descripcion": "Mar combinada del noroeste de 6 a 8 m.",
     "instrucciones": "Esté preparado. Tome precauciones y manténgase informado de la predicción meteorológica más actualizada. Se pueden producir daños graves a personas y bienes, especialmente a aquellos vulnerables o en zonas expuestas al fenómeno.",
-    "probabilidad": "40%-70%"
+    "probabilidad": "mayor 70%"
    },
    "geometry": {
     "type": "Polygon",
@@ -6223,7 +6345,7 @@
   },
   {
    "type": "Feature",
-   "id": "2.49.0.0.724.0.ES.20261217225001.633301COCO20231797547801#0",
+   "id": "2.49.0.0.724.0.ES.20261218104423.633301COCO20231797590663#0",
    "properties": {
     "nivel": "naranja",
     "codigo": "CO",
@@ -6233,7 +6355,7 @@
     "fin": "2026-12-20T22:59:59Z",
     "descripcion": "Mar combinada del noroeste de 6 a 8 m. Además, viento del noroeste de 50 a 74 km/h (fuerza 7 u 8).",
     "instrucciones": "Esté preparado. Tome precauciones y manténgase informado de la predicción meteorológica más actualizada. Se pueden producir daños graves a personas y bienes, especialmente a aquellos vulnerables o en zonas expuestas al fenómeno.",
-    "probabilidad": "40%-70%"
+    "probabilidad": "mayor 70%"
    },
    "geometry": {
     "type": "Polygon",
@@ -6353,7 +6475,7 @@
   },
   {
    "type": "Feature",
-   "id": "2.49.0.0.724.0.ES.20261217225001.633302COCO20231797547801#0",
+   "id": "2.49.0.0.724.0.ES.20261218104423.633302COCO20231797590663#0",
    "properties": {
     "nivel": "naranja",
     "codigo": "CO",
@@ -6363,7 +6485,7 @@
     "fin": "2026-12-20T22:59:59Z",
     "descripcion": "Mar combinada del noroeste de 6 a 8 m. Además, viento del noroeste de 50 a 74 km/h (fuerza 7 u 8).",
     "instrucciones": "Esté preparado. Tome precauciones y manténgase informado de la predicción meteorológica más actualizada. Se pueden producir daños graves a personas y bienes, especialmente a aquellos vulnerables o en zonas expuestas al fenómeno.",
-    "probabilidad": "40%-70%"
+    "probabilidad": "mayor 70%"
    },
    "geometry": {
     "type": "Polygon",
@@ -6523,7 +6645,7 @@
   },
   {
    "type": "Feature",
-   "id": "2.49.0.0.724.0.ES.20261217225001.694304COCO20231797547801#0",
+   "id": "2.49.0.0.724.0.ES.20261218104423.694304COCO20231797590663#0",
    "properties": {
     "nivel": "naranja",
     "codigo": "CO",
@@ -6677,7 +6799,7 @@
   },
   {
    "type": "Feature",
-   "id": "2.49.0.0.724.0.ES.20261217225001.663901COCO20231797547801#0",
+   "id": "2.49.0.0.724.0.ES.20261218104423.663901COCO20231797590663#0",
    "properties": {
     "nivel": "naranja",
     "codigo": "CO",
@@ -6687,7 +6809,7 @@
     "fin": "2026-12-20T22:59:59Z",
     "descripcion": "Mar combinada del noroeste de 6 a 8 m. Además, viento del noroeste de 61 a 74 km/h (fuerza 8).",
     "instrucciones": "Esté preparado. Tome precauciones y manténgase informado de la predicción meteorológica más actualizada. Se pueden producir daños graves a personas y bienes, especialmente a aquellos vulnerables o en zonas expuestas al fenómeno.",
-    "probabilidad": "40%-70%"
+    "probabilidad": "mayor 70%"
    },
    "geometry": {
     "type": "Polygon",
@@ -6863,7 +6985,7 @@
   },
   {
    "type": "Feature",
-   "id": "2.49.0.0.724.0.ES.20261217225001.711501COCO20231797547801#0",
+   "id": "2.49.0.0.724.0.ES.20261218104423.711501COCO20231797590663#0",
    "properties": {
     "nivel": "naranja",
     "codigo": "CO",
@@ -6873,7 +6995,7 @@
     "fin": "2026-12-20T22:59:59Z",
     "descripcion": "Mar combinada del noroeste de 6 a 8 m.",
     "instrucciones": "Esté preparado. Tome precauciones y manténgase informado de la predicción meteorológica más actualizada. Se pueden producir daños graves a personas y bienes, especialmente a aquellos vulnerables o en zonas expuestas al fenómeno.",
-    "probabilidad": "40%-70%"
+    "probabilidad": "mayor 70%"
    },
    "geometry": {
     "type": "Polygon",
@@ -7125,7 +7247,7 @@
   },
   {
    "type": "Feature",
-   "id": "2.49.0.0.724.0.ES.20261217225001.711502COCO20231797547801#0",
+   "id": "2.49.0.0.724.0.ES.20261218104423.711502COCO20231797590663#0",
    "properties": {
     "nivel": "naranja",
     "codigo": "CO",
@@ -7135,7 +7257,7 @@
     "fin": "2026-12-20T22:59:59Z",
     "descripcion": "Mar combinada del noroeste de 6 a 8 m.",
     "instrucciones": "Esté preparado. Tome precauciones y manténgase informado de la predicción meteorológica más actualizada. Se pueden producir daños graves a personas y bienes, especialmente a aquellos vulnerables o en zonas expuestas al fenómeno.",
-    "probabilidad": "40%-70%"
+    "probabilidad": "mayor 70%"
    },
    "geometry": {
     "type": "Polygon",
@@ -7291,7 +7413,7 @@
   },
   {
    "type": "Feature",
-   "id": "2.49.0.0.724.0.ES.20261217225001.754801COCO20231797547801#0",
+   "id": "2.49.0.0.724.0.ES.20261218104423.754801COCO20231797590663#0",
    "properties": {
     "nivel": "naranja",
     "codigo": "CO",
@@ -7301,7 +7423,7 @@
     "fin": "2026-12-20T22:59:59Z",
     "descripcion": "Mar combinada del noroeste de 6 a 8 m. Además, viento del noroeste de 61 a 74 km/h (fuerza 8).",
     "instrucciones": "Esté preparado. Tome precauciones y manténgase informado de la predicción meteorológica más actualizada. Se pueden producir daños graves a personas y bienes, especialmente a aquellos vulnerables o en zonas expuestas al fenómeno.",
-    "probabilidad": "40%-70%"
+    "probabilidad": "mayor 70%"
    },
    "geometry": {
     "type": "Polygon",
@@ -7429,7 +7551,7 @@
   },
   {
    "type": "Feature",
-   "id": "2.49.0.0.724.0.ES.20261217225001.752001COCO20231797547801#0",
+   "id": "2.49.0.0.724.0.ES.20261218104423.752001COCO20231797590663#0",
    "properties": {
     "nivel": "naranja",
     "codigo": "CO",
@@ -7439,7 +7561,7 @@
     "fin": "2026-12-20T22:59:59Z",
     "descripcion": "Mar combinada del noroeste de 6 a 8 m. Además, viento del noroeste de 61 a 74 km/h (fuerza 8).",
     "instrucciones": "Esté preparado. Tome precauciones y manténgase informado de la predicción meteorológica más actualizada. Se pueden producir daños graves a personas y bienes, especialmente a aquellos vulnerables o en zonas expuestas al fenómeno.",
-    "probabilidad": "40%-70%"
+    "probabilidad": "mayor 70%"
    },
    "geometry": {
     "type": "Polygon",
@@ -7536,6 +7658,88 @@
       [
        -2.39,
        43.69
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "2.49.0.0.724.0.ES.20261218104423.645401COCO20231797590663#0",
+   "properties": {
+    "nivel": "naranja",
+    "codigo": "CO",
+    "fenomeno": "Costeros",
+    "zona": "Costa - Sierra Tramontana",
+    "inicio": "2026-12-20T17:00:00Z",
+    "fin": "2026-12-20T22:59:59Z",
+    "descripcion": "Viento del noroeste de 60 a 70 km/h con olas de 3 a 4 m y ola más alta de 6 a 7 m.",
+    "instrucciones": "Esté preparado. Tome precauciones y manténgase informado de la predicción meteorológica más actualizada. Se pueden producir daños graves a personas y bienes, especialmente a aquellos vulnerables o en zonas expuestas al fenómeno.",
+    "probabilidad": "40%-70%"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       2.74,
+       40.2
+      ],
+      [
+       2.93,
+       39.9
+      ],
+      [
+       2.92,
+       39.9
+      ],
+      [
+       2.89,
+       39.89
+      ],
+      [
+       2.83,
+       39.86
+      ],
+      [
+       2.78,
+       39.86
+      ],
+      [
+       2.56,
+       39.7
+      ],
+      [
+       2.53,
+       39.7
+      ],
+      [
+       2.46,
+       39.65
+      ],
+      [
+       2.44,
+       39.64
+      ],
+      [
+       2.26,
+       39.86
+      ],
+      [
+       2.2,
+       39.93
+      ],
+      [
+       2.52,
+       40.12
+      ],
+      [
+       2.57,
+       40.15
+      ],
+      [
+       2.74,
+       40.2
       ]
      ]
     ]
