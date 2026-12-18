@@ -1,6 +1,6 @@
 {
  "type": "FeatureCollection",
- "updated_at": "2026-12-18T13:26:51Z",
+ "updated_at": "2026-12-18T18:19:32Z",
  "source": "AEMET - Plan Meteoalerta",
  "features": [
   {
@@ -991,7 +991,7 @@
   },
   {
    "type": "Feature",
-   "id": "2.49.0.0.724.0.ES.20261218104004.713603COCO19141797590404#0",
+   "id": "2.49.0.0.724.0.ES.20261218180136.713603COCO19141797616896#0",
    "properties": {
     "nivel": "naranja",
     "codigo": "CO",
@@ -999,7 +999,7 @@
     "zona": "Costa - Miño de Pontevedra",
     "inicio": "2026-12-19T05:00:00Z",
     "fin": "2026-12-19T13:59:59Z",
-    "descripcion": "Temporalmente viento del oeste de 62 a 74 km/h (fuerza 8). Mar combinada del noroeste de 5 a 6 m aumentando a 7 a 8 m.",
+    "descripcion": "Viento del oeste de 62 a 74 km/h (fuerza 8). Mar combinada del noroeste de 5 a 6 m aumentando a 7 a 8 m.",
     "instrucciones": "Esté preparado. Tome precauciones y manténgase informado de la predicción meteorológica más actualizada. Se pueden producir daños graves a personas y bienes, especialmente a aquellos vulnerables o en zonas expuestas al fenómeno.",
     "probabilidad": "mayor 70%"
    },
@@ -1065,7 +1065,7 @@
   },
   {
    "type": "Feature",
-   "id": "2.49.0.0.724.0.ES.20261218104004.713601COCO19141797590404#0",
+   "id": "2.49.0.0.724.0.ES.20261218180136.713601COCO19141797616896#0",
    "properties": {
     "nivel": "naranja",
     "codigo": "CO",
@@ -1073,7 +1073,7 @@
     "zona": "Costa - Rias Baixas",
     "inicio": "2026-12-19T05:00:00Z",
     "fin": "2026-12-19T13:59:59Z",
-    "descripcion": "Temporalmente viento del oeste de 62 a 74 km/h (fuerza 8). Mar combinada del noroeste de 5 a 6 m aumentando a 7 a 8 m.",
+    "descripcion": "Viento del oeste de 62 a 74 km/h (fuerza 8). Mar combinada del noroeste de 5 a 6 m aumentando a 7 a 8 m.",
     "instrucciones": "Esté preparado. Tome precauciones y manténgase informado de la predicción meteorológica más actualizada. Se pueden producir daños graves a personas y bienes, especialmente a aquellos vulnerables o en zonas expuestas al fenómeno.",
     "probabilidad": "mayor 70%"
    },
@@ -1259,7 +1259,7 @@
   },
   {
    "type": "Feature",
-   "id": "2.49.0.0.724.0.ES.20261218104004.711504COCO19141797590404#0",
+   "id": "2.49.0.0.724.0.ES.20261218180136.711504COCO19141797616896#0",
    "properties": {
     "nivel": "naranja",
     "codigo": "CO",
@@ -1267,7 +1267,7 @@
     "zona": "Costa - Suroeste de A Coruña",
     "inicio": "2026-12-19T05:00:00Z",
     "fin": "2026-12-19T13:59:59Z",
-    "descripcion": "Temporalmente viento del oeste de 62 a 74 km/h (fuerza 8). Mar combinada del noroeste de 5 a 6 m aumentando a 7 a 8 m.",
+    "descripcion": "Viento del oeste de 62 a 74 km/h (fuerza 8). Mar combinada del noroeste de 5 a 6 m aumentando a 7 a 8 m.",
     "instrucciones": "Esté preparado. Tome precauciones y manténgase informado de la predicción meteorológica más actualizada. Se pueden producir daños graves a personas y bienes, especialmente a aquellos vulnerables o en zonas expuestas al fenómeno.",
     "probabilidad": "mayor 70%"
    },
@@ -2037,7 +2037,7 @@
   },
   {
    "type": "Feature",
-   "id": "2.49.0.0.724.0.ES.20261218102741.711501COCO19231797589661#0",
+   "id": "2.49.0.0.724.0.ES.20261218180136.711501COCO19231797616896#0",
    "properties": {
     "nivel": "rojo",
     "codigo": "CO",
@@ -2045,7 +2045,7 @@
     "zona": "Costa - Noroeste de A Coruña",
     "inicio": "2026-12-19T11:00:00Z",
     "fin": "2026-12-19T22:59:59Z",
-    "descripcion": "Mar combinada del noroeste de 8 a 10 m. Además, viento del oeste de 62 a 74 km/h (fuerza 8), rolando a noroeste.",
+    "descripcion": "Mar combinada del noroeste de 9 a 12 m, pudiendo superar los 12 m mar adentro. Viento del oeste de 62 a 74 km/h (fuerza 8) puntualmente viento del oeste de 75 a 88 km/h (fuerza 9). La potencia del oleaje puede alcanzar los 900 a 1000 kW/m.",
     "instrucciones": "Tome medidas preventivas y actúe según las indicaciones de las autoridades. Manténgase informado de la predicción meteorológica más actualizada. No viaje salvo que sea estrictamente necesario. Se pueden producir daños muy graves o catastróficos a personas y bienes, especialmente a aquellos vulnerables o en zonas expuestas al fenómeno.",
     "probabilidad": "40%-70%"
    },
@@ -2299,7 +2299,7 @@
   },
   {
    "type": "Feature",
-   "id": "2.49.0.0.724.0.ES.20261218102741.711502COCO19231797589661#0",
+   "id": "2.49.0.0.724.0.ES.20261218180136.711502COCO19231797616896#0",
    "properties": {
     "nivel": "rojo",
     "codigo": "CO",
@@ -2307,7 +2307,7 @@
     "zona": "Costa - Oeste de A Coruña",
     "inicio": "2026-12-19T11:00:00Z",
     "fin": "2026-12-19T22:59:59Z",
-    "descripcion": "Mar combinada del noroeste de 8 a 10 m. Además, viento del oeste de 62 a 74 km/h (fuerza 8), rolando a noroeste.",
+    "descripcion": "Mar combinada del noroeste de 9 a 12 m, pudiendo superar los 12 m mar adentro. Viento del oeste de 62 a 74 km/h (fuerza 8) puntualmente viento del oeste de 75 a 88 km/h (fuerza 9). La potencia del oleaje puede alcanzar los 900 a 1000 kW/m.",
     "instrucciones": "Tome medidas preventivas y actúe según las indicaciones de las autoridades. Manténgase informado de la predicción meteorológica más actualizada. No viaje salvo que sea estrictamente necesario. Se pueden producir daños muy graves o catastróficos a personas y bienes, especialmente a aquellos vulnerables o en zonas expuestas al fenómeno.",
     "probabilidad": "40%-70%"
    },
@@ -2465,7 +2465,7 @@
   },
   {
    "type": "Feature",
-   "id": "2.49.0.0.724.0.ES.20261218102741.712701COCO19231797589661#0",
+   "id": "2.49.0.0.724.0.ES.20261218180136.712701COCO19231797616896#0",
    "properties": {
     "nivel": "rojo",
     "codigo": "CO",
@@ -2473,7 +2473,7 @@
     "zona": "Costa - A Mariña",
     "inicio": "2026-12-19T14:00:00Z",
     "fin": "2026-12-19T22:59:59Z",
-    "descripcion": "Mar combinada del noroeste de 8 a 10 m. Además, viento del oeste de 62 a 74 km/h (fuerza 8), rolando a noroeste.",
+    "descripcion": "Mar combinada del noroeste de 8 a 12 m. Viento del oeste de 62 a 74 km/h (fuerza 8) puntualmente viento del oeste de 75 a 88 km/h (fuerza 9). La potencia del oleaje puede alcanzar los 900 a 1000 kW/m.",
     "instrucciones": "Tome medidas preventivas y actúe según las indicaciones de las autoridades. Manténgase informado de la predicción meteorológica más actualizada. No viaje salvo que sea estrictamente necesario. Se pueden producir daños muy graves o catastróficos a personas y bienes, especialmente a aquellos vulnerables o en zonas expuestas al fenómeno.",
     "probabilidad": "40%-70%"
    },
@@ -2709,7 +2709,7 @@
   },
   {
    "type": "Feature",
-   "id": "2.49.0.0.724.0.ES.20261218102741.713603COCO19231797589661#0",
+   "id": "2.49.0.0.724.0.ES.20261218180136.713603COCO19231797616896#0",
    "properties": {
     "nivel": "rojo",
     "codigo": "CO",
@@ -2717,7 +2717,7 @@
     "zona": "Costa - Miño de Pontevedra",
     "inicio": "2026-12-19T14:00:00Z",
     "fin": "2026-12-19T22:59:59Z",
-    "descripcion": "Mar combinada del noroeste de 8 a 10 m. Además, viento del oeste de 62 a 74 km/h (fuerza 8), rolando a noroeste.",
+    "descripcion": "Mar combinada del noroeste de 8 a 12 m. Viento del oeste de 62 a 74 km/h (fuerza 8) puntualmente viento del oeste de 75 a 88 km/h (fuerza 9). La potencia del oleaje puede alcanzar los 900 a 1000 kW/m.",
     "instrucciones": "Tome medidas preventivas y actúe según las indicaciones de las autoridades. Manténgase informado de la predicción meteorológica más actualizada. No viaje salvo que sea estrictamente necesario. Se pueden producir daños muy graves o catastróficos a personas y bienes, especialmente a aquellos vulnerables o en zonas expuestas al fenómeno.",
     "probabilidad": "40%-70%"
    },
@@ -2783,7 +2783,7 @@
   },
   {
    "type": "Feature",
-   "id": "2.49.0.0.724.0.ES.20261218102741.713601COCO19231797589661#0",
+   "id": "2.49.0.0.724.0.ES.20261218180136.713601COCO19231797616896#0",
    "properties": {
     "nivel": "rojo",
     "codigo": "CO",
@@ -2791,7 +2791,7 @@
     "zona": "Costa - Rias Baixas",
     "inicio": "2026-12-19T14:00:00Z",
     "fin": "2026-12-19T22:59:59Z",
-    "descripcion": "Mar combinada del noroeste de 8 a 10 m. Además, viento del oeste de 62 a 74 km/h (fuerza 8), rolando a noroeste.",
+    "descripcion": "Mar combinada del noroeste de 8 a 12 m. Viento del oeste de 62 a 74 km/h (fuerza 8) puntualmente viento del oeste de 75 a 88 km/h (fuerza 9). La potencia del oleaje puede alcanzar los 900 a 1000 kW/m.",
     "instrucciones": "Tome medidas preventivas y actúe según las indicaciones de las autoridades. Manténgase informado de la predicción meteorológica más actualizada. No viaje salvo que sea estrictamente necesario. Se pueden producir daños muy graves o catastróficos a personas y bienes, especialmente a aquellos vulnerables o en zonas expuestas al fenómeno.",
     "probabilidad": "40%-70%"
    },
@@ -2977,7 +2977,7 @@
   },
   {
    "type": "Feature",
-   "id": "2.49.0.0.724.0.ES.20261218102741.711504COCO19231797589661#0",
+   "id": "2.49.0.0.724.0.ES.20261218180136.711504COCO19231797616896#0",
    "properties": {
     "nivel": "rojo",
     "codigo": "CO",
@@ -2985,7 +2985,7 @@
     "zona": "Costa - Suroeste de A Coruña",
     "inicio": "2026-12-19T14:00:00Z",
     "fin": "2026-12-19T22:59:59Z",
-    "descripcion": "Mar combinada del noroeste de 8 a 10 m. Además, viento del oeste de 62 a 74 km/h (fuerza 8), rolando a noroeste.",
+    "descripcion": "Mar combinada del noroeste de 8 a 12 m. Viento del oeste de 62 a 74 km/h (fuerza 8) puntualmente viento del oeste de 75 a 88 km/h (fuerza 9). La potencia del oleaje puede alcanzar los 900 a 1000 kW/m.",
     "instrucciones": "Tome medidas preventivas y actúe según las indicaciones de las autoridades. Manténgase informado de la predicción meteorológica más actualizada. No viaje salvo que sea estrictamente necesario. Se pueden producir daños muy graves o catastróficos a personas y bienes, especialmente a aquellos vulnerables o en zonas expuestas al fenómeno.",
     "probabilidad": "40%-70%"
    },
@@ -3131,7 +3131,7 @@
   },
   {
    "type": "Feature",
-   "id": "2.49.0.0.724.0.ES.20261218102741.633301COCO19231797589661#0",
+   "id": "2.49.0.0.724.0.ES.20261218180136.633301COCO19231797616896#0",
    "properties": {
     "nivel": "rojo",
     "codigo": "CO",
@@ -3139,7 +3139,7 @@
     "zona": "Costa - Litoral occidental asturiano",
     "inicio": "2026-12-19T17:00:00Z",
     "fin": "2026-12-19T22:59:59Z",
-    "descripcion": "Mar combinada del noroeste de 8 a 10 m. Además, viento del oeste o suroeste de 62 a 74 km/h (fuerza 8), rolando a noroeste.",
+    "descripcion": "Mar combinada del noroeste de 8 a 12 m. Además, viento del oeste o suroeste de 62 a 74 km/h (fuerza 8), rolando a noroeste, puntualmente viento del oeste de 75 a 88 km/h (fuerza 9) mar adentro. La potencia del oleaje puede alcanzar los 800 a 900 kW/m.",
     "instrucciones": "Tome medidas preventivas y actúe según las indicaciones de las autoridades. Manténgase informado de la predicción meteorológica más actualizada. No viaje salvo que sea estrictamente necesario. Se pueden producir daños muy graves o catastróficos a personas y bienes, especialmente a aquellos vulnerables o en zonas expuestas al fenómeno.",
     "probabilidad": "40%-70%"
    },
@@ -3261,7 +3261,7 @@
   },
   {
    "type": "Feature",
-   "id": "2.49.0.0.724.0.ES.20261218102741.633302COCO19231797589661#0",
+   "id": "2.49.0.0.724.0.ES.20261218180136.633302COCO19231797616896#0",
    "properties": {
     "nivel": "rojo",
     "codigo": "CO",
@@ -3269,7 +3269,7 @@
     "zona": "Costa - Litoral oriental asturiano",
     "inicio": "2026-12-19T17:00:00Z",
     "fin": "2026-12-19T22:59:59Z",
-    "descripcion": "Mar combinada del noroeste de 8 a 10 m. Además, viento del oeste o suroeste de 62 a 74 km/h (fuerza 8), rolando a noroeste.",
+    "descripcion": "Mar combinada del noroeste de 8 a 12 m. Además, viento del oeste o suroeste de 62 a 74 km/h (fuerza 8), rolando a noroeste, puntualmente viento del oeste de 75 a 88 km/h (fuerza 9) mar adentro. La potencia del oleaje puede alcanzar los 800 a 900 kW/m.",
     "instrucciones": "Tome medidas preventivas y actúe según las indicaciones de las autoridades. Manténgase informado de la predicción meteorológica más actualizada. No viaje salvo que sea estrictamente necesario. Se pueden producir daños muy graves o catastróficos a personas y bienes, especialmente a aquellos vulnerables o en zonas expuestas al fenómeno.",
     "probabilidad": "40%-70%"
    },
@@ -3431,7 +3431,7 @@
   },
   {
    "type": "Feature",
-   "id": "2.49.0.0.724.0.ES.20261218104136.663901COCO19231797590496#0",
+   "id": "2.49.0.0.724.0.ES.20261218180203.663901COCO19231797616923#0",
    "properties": {
     "nivel": "rojo",
     "codigo": "CO",
@@ -3439,7 +3439,7 @@
     "zona": "Costa - Litoral cántabro",
     "inicio": "2026-12-19T20:00:00Z",
     "fin": "2026-12-19T22:59:59Z",
-    "descripcion": "Mar combinada del noroeste de 8 a 10 m. Además, viento del oeste de 62 a 88 km/h (fuerza 8 o 9).",
+    "descripcion": "Mar combinada del noroeste de 8 a 10 m. Además, viento del oeste de 62 a 88 km/h (fuerza 8 o 9). La potencia del oleaje puede alcanzar los 500 a 800 kW/m.",
     "instrucciones": "Tome medidas preventivas y actúe según las indicaciones de las autoridades. Manténgase informado de la predicción meteorológica más actualizada. No viaje salvo que sea estrictamente necesario. Se pueden producir daños muy graves o catastróficos a personas y bienes, especialmente a aquellos vulnerables o en zonas expuestas al fenómeno.",
     "probabilidad": "40%-70%"
    },
@@ -3617,7 +3617,7 @@
   },
   {
    "type": "Feature",
-   "id": "2.49.0.0.724.0.ES.20261218104423.712701COCO20101797590663#0",
+   "id": "2.49.0.0.724.0.ES.20261218175650.712701COCO20101797616610#0",
    "properties": {
     "nivel": "rojo",
     "codigo": "CO",
@@ -3625,7 +3625,7 @@
     "zona": "Costa - A Mariña",
     "inicio": "2026-12-19T23:00:00Z",
     "fin": "2026-12-20T09:59:59Z",
-    "descripcion": "Mar combinada del noroeste de 8 a 9 m. Además, viento del noroeste de 50 a 74 km/h (fuerza 7 u 8).",
+    "descripcion": "Mar combinada del noroeste de 8 a 12 m. Viento del noroeste de 50 a 74 km/h (fuerza 7 u 8), locamente de 75 a 88 km/h (fuerza 8) mar adentro. La potencia del oleaje puede alcanzar los 900 a 1000 kW/m.",
     "instrucciones": "Tome medidas preventivas y actúe según las indicaciones de las autoridades. Manténgase informado de la predicción meteorológica más actualizada. No viaje salvo que sea estrictamente necesario. Se pueden producir daños muy graves o catastróficos a personas y bienes, especialmente a aquellos vulnerables o en zonas expuestas al fenómeno.",
     "probabilidad": "40%-70%"
    },
@@ -3747,7 +3747,7 @@
   },
   {
    "type": "Feature",
-   "id": "2.49.0.0.724.0.ES.20261218104423.754801COCO20171797590663#0",
+   "id": "2.49.0.0.724.0.ES.20261218175650.754801COCO20171797616610#0",
    "properties": {
     "nivel": "rojo",
     "codigo": "CO",
@@ -3755,7 +3755,7 @@
     "zona": "Costa - Bizkaia litoral",
     "inicio": "2026-12-19T23:00:00Z",
     "fin": "2026-12-20T16:59:59Z",
-    "descripcion": "Mar combinada del noroeste de 8 a 9 m aumentando a 9 a 10 m mar adentro. Además, viento del oeste de 61 a 74 km/h (fuerza 8) rolando a noroeste.",
+    "descripcion": "Mar combinada del noroeste de 8 a 10 m. Viento del oeste de 61 a 74 km/h (fuerza 8) rolando a noroeste. La potencia del oleaje puede alcanzar los 600 a 800 kW/m.",
     "instrucciones": "Tome medidas preventivas y actúe según las indicaciones de las autoridades. Manténgase informado de la predicción meteorológica más actualizada. No viaje salvo que sea estrictamente necesario. Se pueden producir daños muy graves o catastróficos a personas y bienes, especialmente a aquellos vulnerables o en zonas expuestas al fenómeno.",
     "probabilidad": "40%-70%"
    },
@@ -4007,7 +4007,7 @@
   },
   {
    "type": "Feature",
-   "id": "2.49.0.0.724.0.ES.20261218104423.752001COCO20171797590663#0",
+   "id": "2.49.0.0.724.0.ES.20261218175650.752001COCO20171797616610#0",
    "properties": {
     "nivel": "rojo",
     "codigo": "CO",
@@ -4015,7 +4015,7 @@
     "zona": "Costa - Gipuzkoa litoral",
     "inicio": "2026-12-19T23:00:00Z",
     "fin": "2026-12-20T16:59:59Z",
-    "descripcion": "Mar combinada del noroeste de 8 a 9 m aumentando a 9 a 10 m mar adentro. Además, viento del oeste de 61 a 74 km/h (fuerza 8) rolando a noroeste.",
+    "descripcion": "Mar combinada del noroeste de 8 a 10 m. Viento del oeste de 61 a 74 km/h (fuerza 8) rolando a noroeste. La potencia del oleaje puede alcanzar los 600 a 800 kW/m.",
     "instrucciones": "Tome medidas preventivas y actúe según las indicaciones de las autoridades. Manténgase informado de la predicción meteorológica más actualizada. No viaje salvo que sea estrictamente necesario. Se pueden producir daños muy graves o catastróficos a personas y bienes, especialmente a aquellos vulnerables o en zonas expuestas al fenómeno.",
     "probabilidad": "40%-70%"
    },
@@ -4121,7 +4121,7 @@
   },
   {
    "type": "Feature",
-   "id": "2.49.0.0.724.0.ES.20261218104423.663901COCO20141797590663#0",
+   "id": "2.49.0.0.724.0.ES.20261218175650.663901COCO20141797616610#0",
    "properties": {
     "nivel": "rojo",
     "codigo": "CO",
@@ -4129,7 +4129,7 @@
     "zona": "Costa - Litoral cántabro",
     "inicio": "2026-12-19T23:00:00Z",
     "fin": "2026-12-20T13:59:59Z",
-    "descripcion": "Mar combinada del noroeste de 8 a 9 m aumentando a 9 a 10 m mar adentro. Además, viento del oeste de 61 a 74 km/h (fuerza 8) rolando a noroeste.",
+    "descripcion": "Mar combinada del noroeste de 8 a 10 m. Además, viento del oeste de 61 a 88 km/h (fuerza 8 o 9) rolando a noroeste, locamente de 89 a 102 km/h (fuerza 10) mar adentro. La potencia del oleaje puede alcanzar los 800 a 900 kW/m.",
     "instrucciones": "Tome medidas preventivas y actúe según las indicaciones de las autoridades. Manténgase informado de la predicción meteorológica más actualizada. No viaje salvo que sea estrictamente necesario. Se pueden producir daños muy graves o catastróficos a personas y bienes, especialmente a aquellos vulnerables o en zonas expuestas al fenómeno.",
     "probabilidad": "40%-70%"
    },
@@ -4307,7 +4307,7 @@
   },
   {
    "type": "Feature",
-   "id": "2.49.0.0.724.0.ES.20261218104423.633301COCO20111797590663#0",
+   "id": "2.49.0.0.724.0.ES.20261218175650.633301COCO20111797616610#0",
    "properties": {
     "nivel": "rojo",
     "codigo": "CO",
@@ -4315,7 +4315,7 @@
     "zona": "Costa - Litoral occidental asturiano",
     "inicio": "2026-12-19T23:00:00Z",
     "fin": "2026-12-20T10:59:59Z",
-    "descripcion": "Mar combinada del noroeste de 8 a 9 m aumentando a 9 a 10 m mar adentro. Además, viento del oeste de 50 a 74 km/h (fuerza 7 u 8) rolando a noroeste.",
+    "descripcion": "Mar combinada del noroeste de 8 a 10 m aumentando a 10 a 12 m mar adentro. Viento del oeste de 50 a 74 km/h (fuerza 7 u 8), locamente de 75 a 88 km/h (fuerza 8) mar adentro. La potencia del oleaje puede alcanzar los 800 a 900 kW/m.",
     "instrucciones": "Tome medidas preventivas y actúe según las indicaciones de las autoridades. Manténgase informado de la predicción meteorológica más actualizada. No viaje salvo que sea estrictamente necesario. Se pueden producir daños muy graves o catastróficos a personas y bienes, especialmente a aquellos vulnerables o en zonas expuestas al fenómeno.",
     "probabilidad": "40%-70%"
    },
@@ -4437,7 +4437,7 @@
   },
   {
    "type": "Feature",
-   "id": "2.49.0.0.724.0.ES.20261218104423.633302COCO20111797590663#0",
+   "id": "2.49.0.0.724.0.ES.20261218175650.633302COCO20111797616610#0",
    "properties": {
     "nivel": "rojo",
     "codigo": "CO",
@@ -4445,7 +4445,7 @@
     "zona": "Costa - Litoral oriental asturiano",
     "inicio": "2026-12-19T23:00:00Z",
     "fin": "2026-12-20T10:59:59Z",
-    "descripcion": "Mar combinada del noroeste de 8 a 9 m aumentando a 9 a 10 m mar adentro. Además, viento del oeste de 50 a 74 km/h (fuerza 7 u 8) rolando a noroeste.",
+    "descripcion": "Mar combinada del noroeste de 8 a 10 m aumentando a 10 a 12 m mar adentro. Viento del oeste de 50 a 74 km/h (fuerza 7 u 8), locamente de 75 a 88 km/h (fuerza 8) mar adentro. La potencia del oleaje puede alcanzar los 800 a 900 kW/m.",
     "instrucciones": "Tome medidas preventivas y actúe según las indicaciones de las autoridades. Manténgase informado de la predicción meteorológica más actualizada. No viaje salvo que sea estrictamente necesario. Se pueden producir daños muy graves o catastróficos a personas y bienes, especialmente a aquellos vulnerables o en zonas expuestas al fenómeno.",
     "probabilidad": "40%-70%"
    },
@@ -4793,7 +4793,7 @@
   },
   {
    "type": "Feature",
-   "id": "2.49.0.0.724.0.ES.20261218104423.713603COCO20091797590663#0",
+   "id": "2.49.0.0.724.0.ES.20261218175650.713603COCO20091797616610#0",
    "properties": {
     "nivel": "rojo",
     "codigo": "CO",
@@ -4801,7 +4801,7 @@
     "zona": "Costa - Miño de Pontevedra",
     "inicio": "2026-12-19T23:00:00Z",
     "fin": "2026-12-20T08:59:59Z",
-    "descripcion": "Mar combinada del noroeste de 8 a 9 m. Además, viento del noroeste de 50 a 74 km/h (fuerza 7 u 8).",
+    "descripcion": "Mar combinada del noroeste de 8 a 12 m.Viento del noroeste de 50 a 74 km/h (fuerza 7 u 8). La potencia del oleaje puede alcanzar los 800 a 900 kW/m.",
     "instrucciones": "Tome medidas preventivas y actúe según las indicaciones de las autoridades. Manténgase informado de la predicción meteorológica más actualizada. No viaje salvo que sea estrictamente necesario. Se pueden producir daños muy graves o catastróficos a personas y bienes, especialmente a aquellos vulnerables o en zonas expuestas al fenómeno.",
     "probabilidad": "40%-70%"
    },
@@ -4867,7 +4867,7 @@
   },
   {
    "type": "Feature",
-   "id": "2.49.0.0.724.0.ES.20261218104423.711501COCO20151797590663#0",
+   "id": "2.49.0.0.724.0.ES.20261218175650.711501COCO20151797616610#0",
    "properties": {
     "nivel": "rojo",
     "codigo": "CO",
@@ -4875,7 +4875,7 @@
     "zona": "Costa - Noroeste de A Coruña",
     "inicio": "2026-12-19T23:00:00Z",
     "fin": "2026-12-20T14:59:59Z",
-    "descripcion": "Mar combinada del noroeste de 8 a 10 m. Además, viento del noroeste de 50 a 74 km/h (fuerza 7 u 8).",
+    "descripcion": "Mar combinada del noroeste de 8 a 12 m. Viento del noroeste de 50 a 74 km/h (fuerza 7 u 8). La potencia del oleaje puede alcanzar los 900 a 1000 kW/m.",
     "instrucciones": "Tome medidas preventivas y actúe según las indicaciones de las autoridades. Manténgase informado de la predicción meteorológica más actualizada. No viaje salvo que sea estrictamente necesario. Se pueden producir daños muy graves o catastróficos a personas y bienes, especialmente a aquellos vulnerables o en zonas expuestas al fenómeno.",
     "probabilidad": "40%-70%"
    },
@@ -5129,7 +5129,7 @@
   },
   {
    "type": "Feature",
-   "id": "2.49.0.0.724.0.ES.20261218104423.711502COCO20151797590663#0",
+   "id": "2.49.0.0.724.0.ES.20261218175650.711502COCO20151797616610#0",
    "properties": {
     "nivel": "rojo",
     "codigo": "CO",
@@ -5137,7 +5137,7 @@
     "zona": "Costa - Oeste de A Coruña",
     "inicio": "2026-12-19T23:00:00Z",
     "fin": "2026-12-20T14:59:59Z",
-    "descripcion": "Mar combinada del noroeste de 8 a 10 m. Además, viento del noroeste de 50 a 74 km/h (fuerza 7 u 8).",
+    "descripcion": "Mar combinada del noroeste de 8 a 12 m. Viento del noroeste de 50 a 74 km/h (fuerza 7 u 8). La potencia del oleaje puede alcanzar los 900 a 1000 kW/m.",
     "instrucciones": "Tome medidas preventivas y actúe según las indicaciones de las autoridades. Manténgase informado de la predicción meteorológica más actualizada. No viaje salvo que sea estrictamente necesario. Se pueden producir daños muy graves o catastróficos a personas y bienes, especialmente a aquellos vulnerables o en zonas expuestas al fenómeno.",
     "probabilidad": "40%-70%"
    },
@@ -5445,7 +5445,7 @@
   },
   {
    "type": "Feature",
-   "id": "2.49.0.0.724.0.ES.20261218104423.713601COCO20091797590663#0",
+   "id": "2.49.0.0.724.0.ES.20261218175650.713601COCO20091797616610#0",
    "properties": {
     "nivel": "rojo",
     "codigo": "CO",
@@ -5453,7 +5453,7 @@
     "zona": "Costa - Rias Baixas",
     "inicio": "2026-12-19T23:00:00Z",
     "fin": "2026-12-20T08:59:59Z",
-    "descripcion": "Mar combinada del noroeste de 8 a 9 m. Además, viento del noroeste de 50 a 74 km/h (fuerza 7 u 8).",
+    "descripcion": "Mar combinada del noroeste de 8 a 12 m.Viento del noroeste de 50 a 74 km/h (fuerza 7 u 8). La potencia del oleaje puede alcanzar los 800 a 900 kW/m.",
     "instrucciones": "Tome medidas preventivas y actúe según las indicaciones de las autoridades. Manténgase informado de la predicción meteorológica más actualizada. No viaje salvo que sea estrictamente necesario. Se pueden producir daños muy graves o catastróficos a personas y bienes, especialmente a aquellos vulnerables o en zonas expuestas al fenómeno.",
     "probabilidad": "40%-70%"
    },
@@ -5639,7 +5639,7 @@
   },
   {
    "type": "Feature",
-   "id": "2.49.0.0.724.0.ES.20261218104423.711504COCO20091797590663#0",
+   "id": "2.49.0.0.724.0.ES.20261218175650.711504COCO20091797616610#0",
    "properties": {
     "nivel": "rojo",
     "codigo": "CO",
@@ -5647,7 +5647,7 @@
     "zona": "Costa - Suroeste de A Coruña",
     "inicio": "2026-12-19T23:00:00Z",
     "fin": "2026-12-20T08:59:59Z",
-    "descripcion": "Mar combinada del noroeste de 8 a 9 m. Además, viento del noroeste de 50 a 74 km/h (fuerza 7 u 8).",
+    "descripcion": "Mar combinada del noroeste de 8 a 12 m.Viento del noroeste de 50 a 74 km/h (fuerza 7 u 8). La potencia del oleaje puede alcanzar los 800 a 900 kW/m.",
     "instrucciones": "Tome medidas preventivas y actúe según las indicaciones de las autoridades. Manténgase informado de la predicción meteorológica más actualizada. No viaje salvo que sea estrictamente necesario. Se pueden producir daños muy graves o catastróficos a personas y bienes, especialmente a aquellos vulnerables o en zonas expuestas al fenómeno.",
     "probabilidad": "40%-70%"
    },
