@@ -1,779 +1,11 @@
 {
  "type": "FeatureCollection",
- "updated_at": "2026-12-21T07:56:30Z",
+ "updated_at": "2026-12-21T17:51:11Z",
  "source": "AEMET - Plan Meteoalerta",
  "features": [
   {
    "type": "Feature",
-   "id": "2.49.0.0.724.0.ES.20261220102826.659101COCO21081797762506#0",
-   "properties": {
-    "nivel": "naranja",
-    "codigo": "CO",
-    "fenomeno": "Costeros",
-    "zona": "Costa - Lanzarote",
-    "inicio": "2026-12-20T14:00:00Z",
-    "fin": "2026-12-21T07:59:59Z",
-    "descripcion": "Mar combinada del norte de 5 a 6 m (principalmente mar de fondo).",
-    "instrucciones": "Esté preparado. Tome precauciones y manténgase informado de la predicción meteorológica más actualizada. Se pueden producir daños graves a personas y bienes, especialmente a aquellos vulnerables o en zonas expuestas al fenómeno.",
-    "probabilidad": "40%-70%"
-   },
-   "geometry": {
-    "type": "Polygon",
-    "coordinates": [
-     [
-      [
-       -13.46,
-       28.65
-      ],
-      [
-       -13.53,
-       28.71
-      ],
-      [
-       -13.65,
-       28.76
-      ],
-      [
-       -13.78,
-       28.79
-      ],
-      [
-       -13.78,
-       28.84
-      ],
-      [
-       -13.74,
-       28.9
-      ],
-      [
-       -13.67,
-       28.92
-      ],
-      [
-       -13.64,
-       28.92
-      ],
-      [
-       -13.6,
-       28.95
-      ],
-      [
-       -13.54,
-       28.96
-      ],
-      [
-       -13.48,
-       29.0
-      ],
-      [
-       -13.45,
-       29.09
-      ],
-      [
-       -13.46,
-       29.13
-      ],
-      [
-       -13.43,
-       29.15
-      ],
-      [
-       -13.42,
-       29.2
-      ],
-      [
-       -13.45,
-       29.23
-      ],
-      [
-       -13.49,
-       29.22
-      ],
-      [
-       -13.5,
-       29.23
-      ],
-      [
-       -13.48,
-       29.28
-      ],
-      [
-       -13.52,
-       29.27
-      ],
-      [
-       -13.53,
-       29.22
-      ],
-      [
-       -13.500001,
-       29.23
-      ],
-      [
-       -13.490001,
-       29.22
-      ],
-      [
-       -13.52,
-       29.17
-      ],
-      [
-       -13.52,
-       29.14
-      ],
-      [
-       -13.56,
-       29.11
-      ],
-      [
-       -13.6,
-       29.14
-      ],
-      [
-       -13.63,
-       29.12
-      ],
-      [
-       -13.66,
-       29.12
-      ],
-      [
-       -13.69,
-       29.09
-      ],
-      [
-       -13.75,
-       29.08
-      ],
-      [
-       -13.81,
-       29.03
-      ],
-      [
-       -13.83,
-       29.01
-      ],
-      [
-       -13.83,
-       28.94
-      ],
-      [
-       -13.86,
-       28.89
-      ],
-      [
-       -13.88,
-       28.89
-      ],
-      [
-       -13.87,
-       28.85
-      ],
-      [
-       -13.8,
-       28.86
-      ],
-      [
-       -13.780001,
-       28.84
-      ],
-      [
-       -13.780001,
-       28.79
-      ],
-      [
-       -13.83,
-       28.8
-      ],
-      [
-       -13.9,
-       28.8
-      ],
-      [
-       -13.99,
-       28.82
-      ],
-      [
-       -14.26,
-       28.96
-      ],
-      [
-       -14.21,
-       28.99
-      ],
-      [
-       -14.15,
-       29.16
-      ],
-      [
-       -14.11,
-       29.23
-      ],
-      [
-       -14.05,
-       29.29
-      ],
-      [
-       -13.99,
-       29.33
-      ],
-      [
-       -13.9,
-       29.38
-      ],
-      [
-       -13.89,
-       29.48
-      ],
-      [
-       -13.87,
-       29.54
-      ],
-      [
-       -13.83,
-       29.6
-      ],
-      [
-       -13.78,
-       29.65
-      ],
-      [
-       -13.72,
-       29.69
-      ],
-      [
-       -13.65,
-       29.72
-      ],
-      [
-       -13.58,
-       29.74
-      ],
-      [
-       -13.5,
-       29.74
-      ],
-      [
-       -13.39,
-       29.72
-      ],
-      [
-       -13.32,
-       29.7
-      ],
-      [
-       -13.25,
-       29.66
-      ],
-      [
-       -13.2,
-       29.62
-      ],
-      [
-       -13.15,
-       29.56
-      ],
-      [
-       -13.12,
-       29.5
-      ],
-      [
-       -13.11,
-       29.43
-      ],
-      [
-       -13.11,
-       29.39
-      ],
-      [
-       -13.07,
-       29.32
-      ],
-      [
-       -13.05,
-       29.25
-      ],
-      [
-       -13.05,
-       29.19
-      ],
-      [
-       -13.06,
-       29.13
-      ],
-      [
-       -13.12,
-       28.91
-      ],
-      [
-       -13.15,
-       28.85
-      ],
-      [
-       -13.18,
-       28.8
-      ],
-      [
-       -13.23,
-       28.75
-      ],
-      [
-       -13.29,
-       28.71
-      ],
-      [
-       -13.35,
-       28.68
-      ],
-      [
-       -13.46,
-       28.65
-      ]
-     ]
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "id": "2.49.0.0.724.0.ES.20261220094130.663901COCO21081797759690#0",
-   "properties": {
-    "nivel": "naranja",
-    "codigo": "CO",
-    "fenomeno": "Costeros",
-    "zona": "Costa - Litoral cántabro",
-    "inicio": "2026-12-20T19:00:00Z",
-    "fin": "2026-12-21T07:59:59Z",
-    "descripcion": "Mar combinada del noroeste de 6 a 8 m, disminuyendo. Viento del oeste o noroeste de 50 a 61 km/h (fuerza 7).",
-    "instrucciones": "Esté preparado. Tome precauciones y manténgase informado de la predicción meteorológica más actualizada. Se pueden producir daños graves a personas y bienes, especialmente a aquellos vulnerables o en zonas expuestas al fenómeno.",
-    "probabilidad": "mayor 70%"
-   },
-   "geometry": {
-    "type": "Polygon",
-    "coordinates": [
-     [
-      [
-       -3.15,
-       43.35
-      ],
-      [
-       -3.19,
-       43.36
-      ],
-      [
-       -3.22,
-       43.39
-      ],
-      [
-       -3.33,
-       43.42
-      ],
-      [
-       -3.43,
-       43.41
-      ],
-      [
-       -3.43,
-       43.47
-      ],
-      [
-       -3.49,
-       43.47
-      ],
-      [
-       -3.55,
-       43.51
-      ],
-      [
-       -3.6,
-       43.51
-      ],
-      [
-       -3.69,
-       43.48
-      ],
-      [
-       -3.77,
-       43.45
-      ],
-      [
-       -3.81,
-       43.41
-      ],
-      [
-       -3.81,
-       43.4
-      ],
-      [
-       -3.83,
-       43.44
-      ],
-      [
-       -3.78,
-       43.46
-      ],
-      [
-       -3.81,
-       43.5
-      ],
-      [
-       -3.86,
-       43.48
-      ],
-      [
-       -3.94,
-       43.47
-      ],
-      [
-       -3.98,
-       43.44
-      ],
-      [
-       -4.05,
-       43.44
-      ],
-      [
-       -4.05,
-       43.43
-      ],
-      [
-       -4.22,
-       43.4
-      ],
-      [
-       -4.28,
-       43.39
-      ],
-      [
-       -4.41,
-       43.4
-      ],
-      [
-       -4.5,
-       43.4
-      ],
-      [
-       -4.51,
-       43.39
-      ],
-      [
-       -4.51,
-       43.51
-      ],
-      [
-       -4.52,
-       43.73
-      ],
-      [
-       -4.3,
-       43.73
-      ],
-      [
-       -4.21,
-       43.76
-      ],
-      [
-       -3.94,
-       43.82
-      ],
-      [
-       -3.85,
-       43.83
-      ],
-      [
-       -3.75,
-       43.82
-      ],
-      [
-       -3.66,
-       43.84
-      ],
-      [
-       -3.56,
-       43.85
-      ],
-      [
-       -3.47,
-       43.84
-      ],
-      [
-       -3.38,
-       43.81
-      ],
-      [
-       -3.19,
-       43.74
-      ],
-      [
-       -3.17,
-       43.63
-      ],
-      [
-       -3.15,
-       43.39
-      ],
-      [
-       -3.15,
-       43.35
-      ]
-     ]
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "id": "2.49.0.0.724.0.ES.20261220094130.754801COCO21081797759690#0",
-   "properties": {
-    "nivel": "naranja",
-    "codigo": "CO",
-    "fenomeno": "Costeros",
-    "zona": "Costa - Bizkaia litoral",
-    "inicio": "2026-12-20T21:00:00Z",
-    "fin": "2026-12-21T07:59:59Z",
-    "descripcion": "Mar combinada del oeste o noroeste de 5 a 8 m, disminuyendo. Viento del oeste o noroeste de 50 a 61 km/h (fuerza 7).",
-    "instrucciones": "Esté preparado. Tome precauciones y manténgase informado de la predicción meteorológica más actualizada. Se pueden producir daños graves a personas y bienes, especialmente a aquellos vulnerables o en zonas expuestas al fenómeno.",
-    "probabilidad": "mayor 70%"
-   },
-   "geometry": {
-    "type": "Polygon",
-    "coordinates": [
-     [
-      [
-       -2.49,
-       43.37
-      ],
-      [
-       -2.54,
-       43.37
-      ],
-      [
-       -2.56,
-       43.39
-      ],
-      [
-       -2.62,
-       43.39
-      ],
-      [
-       -2.72,
-       43.42
-      ],
-      [
-       -2.75,
-       43.46
-      ],
-      [
-       -2.81,
-       43.43
-      ],
-      [
-       -2.94,
-       43.44
-      ],
-      [
-       -2.99,
-       43.39
-      ],
-      [
-       -3.03,
-       43.37
-      ],
-      [
-       -3.01,
-       43.34
-      ],
-      [
-       -3.11,
-       43.36
-      ],
-      [
-       -3.11,
-       43.35
-      ],
-      [
-       -3.15,
-       43.35
-      ],
-      [
-       -3.15,
-       43.39
-      ],
-      [
-       -3.17,
-       43.63
-      ],
-      [
-       -3.19,
-       43.74
-      ],
-      [
-       -3.16,
-       43.73
-      ],
-      [
-       -3.1,
-       43.75
-      ],
-      [
-       -3.01,
-       43.77
-      ],
-      [
-       -2.82,
-       43.79
-      ],
-      [
-       -2.72,
-       43.79
-      ],
-      [
-       -2.62,
-       43.78
-      ],
-      [
-       -2.53,
-       43.75
-      ],
-      [
-       -2.39,
-       43.69
-      ],
-      [
-       -2.41,
-       43.32
-      ],
-      [
-       -2.42,
-       43.33
-      ],
-      [
-       -2.43,
-       43.33
-      ],
-      [
-       -2.49,
-       43.37
-      ]
-     ]
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "id": "2.49.0.0.724.0.ES.20261220094130.752001COCO21081797759690#0",
-   "properties": {
-    "nivel": "naranja",
-    "codigo": "CO",
-    "fenomeno": "Costeros",
-    "zona": "Costa - Gipuzkoa litoral",
-    "inicio": "2026-12-20T21:00:00Z",
-    "fin": "2026-12-21T07:59:59Z",
-    "descripcion": "Mar combinada del oeste o noroeste de 5 a 8 m, disminuyendo. Viento del oeste o noroeste de 50 a 61 km/h (fuerza 7).",
-    "instrucciones": "Esté preparado. Tome precauciones y manténgase informado de la predicción meteorológica más actualizada. Se pueden producir daños graves a personas y bienes, especialmente a aquellos vulnerables o en zonas expuestas al fenómeno.",
-    "probabilidad": "mayor 70%"
-   },
-   "geometry": {
-    "type": "Polygon",
-    "coordinates": [
-     [
-      [
-       -2.39,
-       43.69
-      ],
-      [
-       -2.3,
-       43.67
-      ],
-      [
-       -2.21,
-       43.63
-      ],
-      [
-       -1.96,
-       43.7
-      ],
-      [
-       -1.88,
-       43.72
-      ],
-      [
-       -1.74,
-       43.73
-      ],
-      [
-       -1.72,
-       43.65
-      ],
-      [
-       -1.73,
-       43.48
-      ],
-      [
-       -1.74,
-       43.44
-      ],
-      [
-       -1.79,
-       43.37
-      ],
-      [
-       -1.83,
-       43.38
-      ],
-      [
-       -1.86,
-       43.37
-      ],
-      [
-       -1.92,
-       43.34
-      ],
-      [
-       -1.96,
-       43.34
-      ],
-      [
-       -1.99,
-       43.32
-      ],
-      [
-       -2.04,
-       43.32
-      ],
-      [
-       -2.18,
-       43.29
-      ],
-      [
-       -2.21,
-       43.31
-      ],
-      [
-       -2.27,
-       43.3
-      ],
-      [
-       -2.35,
-       43.3
-      ],
-      [
-       -2.36,
-       43.3
-      ],
-      [
-       -2.41,
-       43.32
-      ],
-      [
-       -2.39,
-       43.69
-      ]
-     ]
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "id": "2.49.0.0.724.0.ES.20261220104529.795201COCO22201797763529#0",
+   "id": "2.49.0.0.724.0.ES.20261221103011.795201COCO22201797849011#0",
    "properties": {
     "nivel": "naranja",
     "codigo": "CO",
@@ -959,7 +191,157 @@
   },
   {
    "type": "Feature",
-   "id": "2.49.0.0.724.0.ES.20261220104529.691703COCO22231797763529#0",
+   "id": "2.49.0.0.724.0.ES.20261221103011.610403COCO22131797849011#0",
+   "properties": {
+    "nivel": "naranja",
+    "codigo": "CO",
+    "fenomeno": "Costeros",
+    "zona": "Costa - Poniente y Almería Capital",
+    "inicio": "2026-12-22T06:00:00Z",
+    "fin": "2026-12-22T12:59:59Z",
+    "descripcion": "Viento del oeste de 60 a 70 km/h (fuerza 8) y olas de 3 a 4 m.",
+    "instrucciones": "Esté preparado. Tome precauciones y manténgase informado de la predicción meteorológica más actualizada. Se pueden producir daños graves a personas y bienes, especialmente a aquellos vulnerables o en zonas expuestas al fenómeno.",
+    "probabilidad": "40%-70%"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -3.11,
+       36.42
+      ],
+      [
+       -3.12,
+       36.5
+      ],
+      [
+       -3.13,
+       36.75
+      ],
+      [
+       -3.11,
+       36.75
+      ],
+      [
+       -3.02,
+       36.75
+      ],
+      [
+       -2.98,
+       36.74
+      ],
+      [
+       -2.92,
+       36.75
+      ],
+      [
+       -2.86,
+       36.7
+      ],
+      [
+       -2.82,
+       36.71
+      ],
+      [
+       -2.77,
+       36.68
+      ],
+      [
+       -2.7,
+       36.68
+      ],
+      [
+       -2.64,
+       36.7
+      ],
+      [
+       -2.62,
+       36.73
+      ],
+      [
+       -2.6,
+       36.78
+      ],
+      [
+       -2.56,
+       36.82
+      ],
+      [
+       -2.47,
+       36.84
+      ],
+      [
+       -2.43,
+       36.81
+      ],
+      [
+       -2.37,
+       36.84
+      ],
+      [
+       -2.29,
+       36.82
+      ],
+      [
+       -2.23,
+       36.77
+      ],
+      [
+       -2.2,
+       36.73
+      ],
+      [
+       -2.15,
+       36.39
+      ],
+      [
+       -2.26,
+       36.39
+      ],
+      [
+       -2.33,
+       36.41
+      ],
+      [
+       -2.42,
+       36.44
+      ],
+      [
+       -2.51,
+       36.38
+      ],
+      [
+       -2.59,
+       36.36
+      ],
+      [
+       -2.68,
+       36.35
+      ],
+      [
+       -2.76,
+       36.35
+      ],
+      [
+       -2.85,
+       36.37
+      ],
+      [
+       -3.0,
+       36.42
+      ],
+      [
+       -3.11,
+       36.42
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "2.49.0.0.724.0.ES.20261221100936.691703COCO22231797847776#0",
    "properties": {
     "nivel": "naranja",
     "codigo": "CO",
@@ -1129,7 +511,7 @@
   },
   {
    "type": "Feature",
-   "id": "2.49.0.0.724.0.ES.20261220104529.645301COCO22231797763529#0",
+   "id": "2.49.0.0.724.0.ES.20261221101631.645301COCO22231797848191#0",
    "properties": {
     "nivel": "naranja",
     "codigo": "CO",
@@ -1495,7 +877,7 @@
   },
   {
    "type": "Feature",
-   "id": "2.49.0.0.724.0.ES.20261220104529.645501COCO22231797763529#0",
+   "id": "2.49.0.0.724.0.ES.20261221101631.645501COCO22231797848191#0",
    "properties": {
     "nivel": "naranja",
     "codigo": "CO",
@@ -1749,7 +1131,7 @@
   },
   {
    "type": "Feature",
-   "id": "2.49.0.0.724.0.ES.20261220104529.645402COCO22231797763529#0",
+   "id": "2.49.0.0.724.0.ES.20261221101631.645402COCO22231797848191#0",
    "properties": {
     "nivel": "naranja",
     "codigo": "CO",
@@ -1899,7 +1281,7 @@
   },
   {
    "type": "Feature",
-   "id": "2.49.0.0.724.0.ES.20261220225001.691703COCO23191797807001#0",
+   "id": "2.49.0.0.724.0.ES.20261221103131.691703COCO23191797849091#0",
    "properties": {
     "nivel": "naranja",
     "codigo": "CO",
@@ -2069,15 +1451,15 @@
   },
   {
    "type": "Feature",
-   "id": "2.49.0.0.724.0.ES.20261220225001.645501COCO23151797807001#0",
+   "id": "2.49.0.0.724.0.ES.20261221103131.645501COCO23231797849091#0",
    "properties": {
     "nivel": "naranja",
     "codigo": "CO",
     "fenomeno": "Costeros",
     "zona": "Costa - Menorca",
     "inicio": "2026-12-22T23:00:00Z",
-    "fin": "2026-12-23T14:59:59Z",
-    "descripcion": "Viento del norte de 60 a 80 km/h (fuerza 8 a 9) con olas de 4 a 6 m (ola máxima en torno a 10 m).",
+    "fin": "2026-12-23T22:59:59Z",
+    "descripcion": "Viento del norte de 60 a 70 km/h (fuerza 8) con olas de 4 a 5 m (ola máxima en torno a 9 m).",
     "instrucciones": "Esté preparado. Tome precauciones y manténgase informado de la predicción meteorológica más actualizada. Se pueden producir daños graves a personas y bienes, especialmente a aquellos vulnerables o en zonas expuestas al fenómeno.",
     "probabilidad": "40%-70%"
    },
@@ -2323,7 +1705,7 @@
   },
   {
    "type": "Feature",
-   "id": "2.49.0.0.724.0.ES.20261220225001.645402COCO23151797807001#0",
+   "id": "2.49.0.0.724.0.ES.20261221103131.645402COCO23151797849091#0",
    "properties": {
     "nivel": "naranja",
     "codigo": "CO",
@@ -2331,7 +1713,7 @@
     "zona": "Costa - Norte y nordeste de Mallorca",
     "inicio": "2026-12-22T23:00:00Z",
     "fin": "2026-12-23T14:59:59Z",
-    "descripcion": "Viento del norte de 60 a 80 km/h (fuerza 8 a 9) con olas de 4 a 6 m (ola máxima en torno a 10 m).",
+    "descripcion": "Viento del norte de 60 a 70 km/h (fuerza 8) con olas de 4 a 5 m (ola máxima en torno a 9 m).",
     "instrucciones": "Esté preparado. Tome precauciones y manténgase informado de la predicción meteorológica más actualizada. Se pueden producir daños graves a personas y bienes, especialmente a aquellos vulnerables o en zonas expuestas al fenómeno.",
     "probabilidad": "40%-70%"
    },
