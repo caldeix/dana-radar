@@ -1,6 +1,6 @@
 {
  "type": "FeatureCollection",
- "updated_at": "2026-12-22T06:56:49Z",
+ "updated_at": "2026-12-22T14:55:49Z",
  "source": "AEMET - Plan Meteoalerta",
  "features": [
   {
@@ -191,165 +191,15 @@
   },
   {
    "type": "Feature",
-   "id": "2.49.0.0.724.0.ES.20261221103011.610403COCO22131797849011#0",
-   "properties": {
-    "nivel": "naranja",
-    "codigo": "CO",
-    "fenomeno": "Costeros",
-    "zona": "Costa - Poniente y Almería Capital",
-    "inicio": "2026-12-22T06:00:00Z",
-    "fin": "2026-12-22T12:59:59Z",
-    "descripcion": "Viento del oeste de 60 a 70 km/h (fuerza 8) y olas de 3 a 4 m.",
-    "instrucciones": "Esté preparado. Tome precauciones y manténgase informado de la predicción meteorológica más actualizada. Se pueden producir daños graves a personas y bienes, especialmente a aquellos vulnerables o en zonas expuestas al fenómeno.",
-    "probabilidad": "40%-70%"
-   },
-   "geometry": {
-    "type": "Polygon",
-    "coordinates": [
-     [
-      [
-       -3.11,
-       36.42
-      ],
-      [
-       -3.12,
-       36.5
-      ],
-      [
-       -3.13,
-       36.75
-      ],
-      [
-       -3.11,
-       36.75
-      ],
-      [
-       -3.02,
-       36.75
-      ],
-      [
-       -2.98,
-       36.74
-      ],
-      [
-       -2.92,
-       36.75
-      ],
-      [
-       -2.86,
-       36.7
-      ],
-      [
-       -2.82,
-       36.71
-      ],
-      [
-       -2.77,
-       36.68
-      ],
-      [
-       -2.7,
-       36.68
-      ],
-      [
-       -2.64,
-       36.7
-      ],
-      [
-       -2.62,
-       36.73
-      ],
-      [
-       -2.6,
-       36.78
-      ],
-      [
-       -2.56,
-       36.82
-      ],
-      [
-       -2.47,
-       36.84
-      ],
-      [
-       -2.43,
-       36.81
-      ],
-      [
-       -2.37,
-       36.84
-      ],
-      [
-       -2.29,
-       36.82
-      ],
-      [
-       -2.23,
-       36.77
-      ],
-      [
-       -2.2,
-       36.73
-      ],
-      [
-       -2.15,
-       36.39
-      ],
-      [
-       -2.26,
-       36.39
-      ],
-      [
-       -2.33,
-       36.41
-      ],
-      [
-       -2.42,
-       36.44
-      ],
-      [
-       -2.51,
-       36.38
-      ],
-      [
-       -2.59,
-       36.36
-      ],
-      [
-       -2.68,
-       36.35
-      ],
-      [
-       -2.76,
-       36.35
-      ],
-      [
-       -2.85,
-       36.37
-      ],
-      [
-       -3.0,
-       36.42
-      ],
-      [
-       -3.11,
-       36.42
-      ]
-     ]
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "id": "2.49.0.0.724.0.ES.20261221100936.691703COCO22231797847776#0",
+   "id": "2.49.0.0.724.0.ES.20261222094446.691703COCO23231797932686#0",
    "properties": {
     "nivel": "naranja",
     "codigo": "CO",
     "fenomeno": "Costeros",
     "zona": "Costa - Ampurdán",
     "inicio": "2026-12-22T09:00:00Z",
-    "fin": "2026-12-22T22:59:59Z",
-    "descripcion": "Viento del norte y noroeste de 60 a 70 km/h (fuerza 8) y olas de 3 a 5 m con ola máxima de 7 a 8 m.",
+    "fin": "2026-12-23T22:59:59Z",
+    "descripcion": "Viento del norte y noroeste de 60 a 80 km/h (fuerza 8 a 9) con olas de 4 a 5 m (ola máxima en torno a 8 m).",
     "instrucciones": "Esté preparado. Tome precauciones y manténgase informado de la predicción meteorológica más actualizada. Se pueden producir daños graves a personas y bienes, especialmente a aquellos vulnerables o en zonas expuestas al fenómeno.",
     "probabilidad": "40%-70%"
    },
@@ -877,14 +727,14 @@
   },
   {
    "type": "Feature",
-   "id": "2.49.0.0.724.0.ES.20261221101631.645501COCO22231797848191#0",
+   "id": "2.49.0.0.724.0.ES.20261222092144.645501COCO23231797931304#0",
    "properties": {
     "nivel": "naranja",
     "codigo": "CO",
     "fenomeno": "Costeros",
     "zona": "Costa - Menorca",
     "inicio": "2026-12-22T15:00:00Z",
-    "fin": "2026-12-22T22:59:59Z",
+    "fin": "2026-12-23T22:59:59Z",
     "descripcion": "Viento del norte de 60 a 70 km/h (fuerza 8) y olas de 4 a 5 m con ola máxima de 8 a 9 m.",
     "instrucciones": "Esté preparado. Tome precauciones y manténgase informado de la predicción meteorológica más actualizada. Se pueden producir daños graves a personas y bienes, especialmente a aquellos vulnerables o en zonas expuestas al fenómeno.",
     "probabilidad": "40%-70%"
@@ -1131,15 +981,15 @@
   },
   {
    "type": "Feature",
-   "id": "2.49.0.0.724.0.ES.20261221101631.645402COCO22231797848191#0",
+   "id": "2.49.0.0.724.0.ES.20261222092144.645402COCO23151797931304#0",
    "properties": {
     "nivel": "naranja",
     "codigo": "CO",
     "fenomeno": "Costeros",
     "zona": "Costa - Norte y nordeste de Mallorca",
     "inicio": "2026-12-22T18:00:00Z",
-    "fin": "2026-12-22T22:59:59Z",
-    "descripcion": "Viento del norte de 60 a 70 km/h (fuerza 8) y olas de 4 m con ola máxima de 7 m.",
+    "fin": "2026-12-23T14:59:59Z",
+    "descripcion": "Viento del norte de 60 a 70 km/h (fuerza 8) y olas de 4 a 5 m con ola máxima de 9 m.",
     "instrucciones": "Esté preparado. Tome precauciones y manténgase informado de la predicción meteorológica más actualizada. Se pueden producir daños graves a personas y bienes, especialmente a aquellos vulnerables o en zonas expuestas al fenómeno.",
     "probabilidad": "40%-70%"
    },
@@ -1281,15 +1131,15 @@
   },
   {
    "type": "Feature",
-   "id": "2.49.0.0.724.0.ES.20261221103131.691703COCO23191797849091#0",
+   "id": "2.49.0.0.724.0.ES.20261222092144.645405COCO23101797931304#0",
    "properties": {
     "nivel": "naranja",
     "codigo": "CO",
     "fenomeno": "Costeros",
-    "zona": "Costa - Ampurdán",
+    "zona": "Costa - Levante mallorquín",
     "inicio": "2026-12-22T23:00:00Z",
-    "fin": "2026-12-23T18:59:59Z",
-    "descripcion": "Viento del norte de 60 a 80 km/h (fuerza 8 a 9) con olas de 4 a 5 m (ola máxima en torno a 8 m).",
+    "fin": "2026-12-23T09:59:59Z",
+    "descripcion": "Viento del norte de 60 a 70 km/h (fuerza 8) y olas de 4 a 5 m con ola máxima de 9 m.",
     "instrucciones": "Esté preparado. Tome precauciones y manténgase informado de la predicción meteorológica más actualizada. Se pueden producir daños graves a personas y bienes, especialmente a aquellos vulnerables o en zonas expuestas al fenómeno.",
     "probabilidad": "40%-70%"
    },
@@ -1298,406 +1148,104 @@
     "coordinates": [
      [
       [
-       3.08,
-       41.82
+       3.41,
+       39.64
       ],
       [
-       3.09,
-       41.83
+       3.43,
+       39.63
       ],
       [
-       3.15,
-       41.85
+       3.44,
+       39.63
       ],
       [
-       3.2,
-       41.89
+       3.78,
+       39.44
       ],
       [
-       3.23,
-       41.97
+       3.61,
+       39.2
       ],
       [
-       3.2,
-       42.0
+       3.55,
+       39.14
       ],
       [
-       3.2,
-       42.05
+       3.48,
+       39.09
       ],
       [
-       3.21,
-       42.06
+       3.37,
+       39.03
       ],
       [
-       3.17,
-       42.12
-      ],
-      [
-       3.13,
-       42.13
-      ],
-      [
-       3.11,
-       42.17
-      ],
-      [
-       3.12,
-       42.22
-      ],
-      [
-       3.16,
-       42.26
-      ],
-      [
-       3.22,
-       42.23
-      ],
-      [
-       3.28,
-       42.25
-      ],
-      [
-       3.28,
-       42.28
-      ],
-      [
-       3.31,
-       42.32
+       3.32,
+       38.95
       ],
       [
        3.27,
-       42.34
+       38.9
       ],
       [
-       3.24,
-       42.34
+       3.21,
+       38.86
       ],
       [
-       3.16,
-       42.36
+       3.14,
+       38.82
       ],
       [
-       3.16,
-       42.41
+       3.07,
+       38.8
       ],
       [
-       3.18,
-       42.44
+       2.99,
+       38.79
       ],
       [
-       3.25,
-       42.43
+       2.87,
+       38.8
       ],
       [
-       3.71,
-       42.44
+       2.9,
+       38.88
       ],
       [
-       3.75,
-       42.41
+       3.03,
+       39.29
       ],
       [
-       3.77,
-       42.35
+       3.07,
+       39.27
       ],
       [
-       3.77,
-       42.29
+       3.15,
+       39.33
       ],
       [
-       3.75,
-       42.22
+       3.23,
+       39.36
       ],
       [
-       3.72,
-       42.16
+       3.28,
+       39.42
       ],
       [
-       3.67,
-       42.09
-      ],
-      [
-       3.68,
-       41.94
-      ],
-      [
-       3.67,
-       41.88
-      ],
-      [
-       3.64,
-       41.82
-      ],
-      [
-       3.58,
-       41.72
-      ],
-      [
-       3.52,
-       41.66
-      ],
-      [
-       3.46,
-       41.61
-      ],
-      [
-       3.08,
-       41.82
-      ]
-     ]
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "id": "2.49.0.0.724.0.ES.20261221103131.645501COCO23231797849091#0",
-   "properties": {
-    "nivel": "naranja",
-    "codigo": "CO",
-    "fenomeno": "Costeros",
-    "zona": "Costa - Menorca",
-    "inicio": "2026-12-22T23:00:00Z",
-    "fin": "2026-12-23T22:59:59Z",
-    "descripcion": "Viento del norte de 60 a 70 km/h (fuerza 8) con olas de 4 a 5 m (ola máxima en torno a 9 m).",
-    "instrucciones": "Esté preparado. Tome precauciones y manténgase informado de la predicción meteorológica más actualizada. Se pueden producir daños graves a personas y bienes, especialmente a aquellos vulnerables o en zonas expuestas al fenómeno.",
-    "probabilidad": "40%-70%"
-   },
-   "geometry": {
-    "type": "Polygon",
-    "coordinates": [
-     [
-      [
-       3.45,
-       40.22
-      ],
-      [
-       3.52,
-       40.29
-      ],
-      [
-       3.59,
-       40.33
-      ],
-      [
-       3.66,
-       40.36
-      ],
-      [
-       3.75,
-       40.38
-      ],
-      [
-       3.92,
-       40.4
-      ],
-      [
-       3.99,
-       40.42
-      ],
-      [
-       4.08,
-       40.43
-      ],
-      [
-       4.17,
-       40.42
-      ],
-      [
-       4.26,
-       40.4
-      ],
-      [
-       4.37,
-       40.36
-      ],
-      [
-       4.44,
-       40.32
-      ],
-      [
-       4.48,
-       40.28
-      ],
-      [
-       4.58,
-       40.23
-      ],
-      [
-       4.64,
-       40.17
-      ],
-      [
-       4.68,
-       40.11
-      ],
-      [
-       4.73,
-       39.99
-      ],
-      [
-       4.75,
-       39.93
-      ],
-      [
-       4.76,
-       39.87
-      ],
-      [
-       4.75,
-       39.81
-      ],
-      [
-       4.68,
-       39.66
-      ],
-      [
-       4.64,
-       39.6
-      ],
-      [
-       4.58,
-       39.55
-      ],
-      [
-       4.52,
-       39.52
-      ],
-      [
-       4.44,
-       39.49
-      ],
-      [
-       4.36,
-       39.47
-      ],
-      [
-       4.27,
-       39.47
-      ],
-      [
-       4.18,
-       39.48
-      ],
-      [
-       4.09,
+       3.3,
        39.5
       ],
       [
-       4.02,
-       39.53
+       3.38,
+       39.56
       ],
       [
-       3.88,
-       39.59
+       3.4,
+       39.63
       ],
       [
-       3.8,
-       39.68
-      ],
-      [
-       3.86,
-       39.92
-      ],
-      [
-       3.97,
-       39.93
-      ],
-      [
-       4.02,
-       39.92
-      ],
-      [
-       4.1,
-       39.88
-      ],
-      [
-       4.2,
-       39.83
-      ],
-      [
-       4.27,
-       39.81
-      ],
-      [
-       4.31,
-       39.85
-      ],
-      [
-       4.31,
-       39.89
-      ],
-      [
-       4.28,
-       39.93
-      ],
-      [
-       4.25,
-       40.0
-      ],
-      [
-       4.23,
-       40.0
-      ],
-      [
-       4.17,
-       40.03
-      ],
-      [
-       4.17,
-       40.06
-      ],
-      [
-       4.03,
-       40.07
-      ],
-      [
-       3.98,
-       40.05
-      ],
-      [
-       3.88,
-       40.06
-      ],
-      [
-       3.82,
-       40.05
-      ],
-      [
-       3.79,
-       40.02
-      ],
-      [
-       3.83,
-       40.0
-      ],
-      [
-       3.83,
-       39.97
-      ],
-      [
-       3.82,
-       39.93
-      ],
-      [
-       3.859999,
-       39.92
-      ],
-      [
-       3.799999,
-       39.68
-      ],
-      [
-       3.53,
-       39.99
-      ],
-      [
-       3.49,
-       40.1
-      ],
-      [
-       3.45,
-       40.22
+       3.41,
+       39.64
       ]
      ]
     ]
@@ -1705,15 +1253,15 @@
   },
   {
    "type": "Feature",
-   "id": "2.49.0.0.724.0.ES.20261221103131.645402COCO23151797849091#0",
+   "id": "2.49.0.0.724.0.ES.20261222092144.645401COCO23101797931304#0",
    "properties": {
     "nivel": "naranja",
     "codigo": "CO",
     "fenomeno": "Costeros",
-    "zona": "Costa - Norte y nordeste de Mallorca",
-    "inicio": "2026-12-22T23:00:00Z",
-    "fin": "2026-12-23T14:59:59Z",
-    "descripcion": "Viento del norte de 60 a 70 km/h (fuerza 8) con olas de 4 a 5 m (ola máxima en torno a 9 m).",
+    "zona": "Costa - Sierra Tramontana",
+    "inicio": "2026-12-23T02:00:00Z",
+    "fin": "2026-12-23T09:59:59Z",
+    "descripcion": "Viento del norte de 60 a 70 km/h (fuerza 8) y olas de 4 a 5 m con ola máxima de 9 m.",
     "instrucciones": "Esté preparado. Tome precauciones y manténgase informado de la predicción meteorológica más actualizada. Se pueden producir daños graves a personas y bienes, especialmente a aquellos vulnerables o en zonas expuestas al fenómeno.",
     "probabilidad": "40%-70%"
    },
@@ -1724,128 +1272,60 @@
       [
        2.74,
        40.2
-      ],
-      [
-       3.04,
-       40.28
-      ],
-      [
-       3.12,
-       40.29
-      ],
-      [
-       3.21,
-       40.29
-      ],
-      [
-       3.29,
-       40.28
-      ],
-      [
-       3.37,
-       40.26
-      ],
-      [
-       3.45,
-       40.22
-      ],
-      [
-       3.49,
-       40.1
-      ],
-      [
-       3.53,
-       39.99
-      ],
-      [
-       3.8,
-       39.68
-      ],
-      [
-       3.88,
-       39.59
-      ],
-      [
-       3.78,
-       39.44
-      ],
-      [
-       3.44,
-       39.63
-      ],
-      [
-       3.44,
-       39.64
-      ],
-      [
-       3.46,
-       39.69
-      ],
-      [
-       3.45,
-       39.72
-      ],
-      [
-       3.41,
-       39.76
-      ],
-      [
-       3.35,
-       39.79
-      ],
-      [
-       3.33,
-       39.76
-      ],
-      [
-       3.26,
-       39.73
-      ],
-      [
-       3.15,
-       39.77
-      ],
-      [
-       3.12,
-       39.82
-      ],
-      [
-       3.2,
-       39.86
-      ],
-      [
-       3.17,
-       39.88
-      ],
-      [
-       3.11,
-       39.86
-      ],
-      [
-       3.08,
-       39.89
-      ],
-      [
-       3.09,
-       39.91
-      ],
-      [
-       3.03,
-       39.94
-      ],
-      [
-       2.99,
-       39.91
-      ],
-      [
-       2.95,
-       39.92
       ],
       [
        2.93,
        39.9
       ],
       [
+       2.92,
+       39.9
+      ],
+      [
+       2.89,
+       39.89
+      ],
+      [
+       2.83,
+       39.86
+      ],
+      [
+       2.78,
+       39.86
+      ],
+      [
+       2.56,
+       39.7
+      ],
+      [
+       2.53,
+       39.7
+      ],
+      [
+       2.46,
+       39.65
+      ],
+      [
+       2.44,
+       39.64
+      ],
+      [
+       2.26,
+       39.86
+      ],
+      [
+       2.2,
+       39.93
+      ],
+      [
+       2.52,
+       40.12
+      ],
+      [
+       2.57,
+       40.15
+      ],
+      [
        2.74,
        40.2
       ]
@@ -1855,7 +1335,7 @@
   },
   {
    "type": "Feature",
-   "id": "2.49.0.0.724.0.ES.20261221225001.645501COCO24081797893401#0",
+   "id": "2.49.0.0.724.0.ES.20261222103042.645501COCO24081797935442#0",
    "properties": {
     "nivel": "naranja",
     "codigo": "CO",
