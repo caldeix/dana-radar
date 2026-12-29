@@ -1,11 +1,11 @@
 {
  "type": "FeatureCollection",
- "updated_at": "2026-12-29T08:14:49Z",
+ "updated_at": "2026-12-29T16:41:27Z",
  "source": "AEMET - Plan Meteoalerta",
  "features": [
   {
    "type": "Feature",
-   "id": "2.49.0.0.724.0.ES.20261228225002.712701COCO31231798498202#0",
+   "id": "2.49.0.0.724.0.ES.20261229102713.712701COCO31231798540033#0",
    "properties": {
     "nivel": "naranja",
     "codigo": "CO",
@@ -135,7 +135,7 @@
   },
   {
    "type": "Feature",
-   "id": "2.49.0.0.724.0.ES.20261228225002.754801COCO31231798498202#0",
+   "id": "2.49.0.0.724.0.ES.20261229102713.754801COCO31231798540033#0",
    "properties": {
     "nivel": "naranja",
     "codigo": "CO",
@@ -143,7 +143,7 @@
     "zona": "Costa - Bizkaia litoral",
     "inicio": "2026-12-30T23:00:00Z",
     "fin": "2026-12-31T22:59:59Z",
-    "descripcion": "Mar combinada del Noroeste de 5 a 6 m aumentando a 6 a 8 m. Viento del Oeste de 50 a 61 km/h (fuerza 7).",
+    "descripcion": "Mar combinada del Noroeste de 5 a 6 m aumentando a 6 a 8 m. Viento del Oeste de 62 a 74 km/h (fuerza 8) disminuyendo a 50 a 61 km/h (fuerza 7).",
     "instrucciones": "Esté preparado. Tome precauciones y manténgase informado de la predicción meteorológica más actualizada. Se pueden producir daños graves a personas y bienes, especialmente a aquellos vulnerables o en zonas expuestas al fenómeno.",
     "probabilidad": "40%-70%"
    },
@@ -273,7 +273,7 @@
   },
   {
    "type": "Feature",
-   "id": "2.49.0.0.724.0.ES.20261228225002.752001COCO31231798498202#0",
+   "id": "2.49.0.0.724.0.ES.20261229102713.752001COCO31231798540033#0",
    "properties": {
     "nivel": "naranja",
     "codigo": "CO",
@@ -281,7 +281,7 @@
     "zona": "Costa - Gipuzkoa litoral",
     "inicio": "2026-12-30T23:00:00Z",
     "fin": "2026-12-31T22:59:59Z",
-    "descripcion": "Mar combinada del Noroeste de 5 a 6 m aumentando a 6 a 8 m. Viento del Oeste de 50 a 61 km/h (fuerza 7).",
+    "descripcion": "Mar combinada del Noroeste de 5 a 6 m aumentando a 6 a 8 m. Viento del Oeste de 62 a 74 km/h (fuerza 8) disminuyendo a 50 a 61 km/h (fuerza 7).",
     "instrucciones": "Esté preparado. Tome precauciones y manténgase informado de la predicción meteorológica más actualizada. Se pueden producir daños graves a personas y bienes, especialmente a aquellos vulnerables o en zonas expuestas al fenómeno.",
     "probabilidad": "40%-70%"
    },
@@ -387,7 +387,7 @@
   },
   {
    "type": "Feature",
-   "id": "2.49.0.0.724.0.ES.20261228225002.663901COCO31231798498202#0",
+   "id": "2.49.0.0.724.0.ES.20261229102713.663901COCO31231798540033#0",
    "properties": {
     "nivel": "naranja",
     "codigo": "CO",
@@ -573,7 +573,7 @@
   },
   {
    "type": "Feature",
-   "id": "2.49.0.0.724.0.ES.20261228225002.633301COCO31231798498202#0",
+   "id": "2.49.0.0.724.0.ES.20261229102713.633301COCO31231798540033#0",
    "properties": {
     "nivel": "naranja",
     "codigo": "CO",
@@ -581,7 +581,7 @@
     "zona": "Costa - Litoral occidental asturiano",
     "inicio": "2026-12-30T23:00:00Z",
     "fin": "2026-12-31T22:59:59Z",
-    "descripcion": "Mar combinada del Noroeste de 5 a 6 m aumentando a 6 a 8 m. Viento del Oeste de 50 a 61 km/h (fuerza 7).",
+    "descripcion": "Mar combinada del Noroeste de 5 a 6 m aumentando a 6 a 8 m. Viento del Oeste de 50 a 61 km/h (fuerza 7), ocasionalmente de 62 a 74 km/h (fuerza 8) de madrugada.",
     "instrucciones": "Esté preparado. Tome precauciones y manténgase informado de la predicción meteorológica más actualizada. Se pueden producir daños graves a personas y bienes, especialmente a aquellos vulnerables o en zonas expuestas al fenómeno.",
     "probabilidad": "40%-70%"
    },
@@ -703,7 +703,7 @@
   },
   {
    "type": "Feature",
-   "id": "2.49.0.0.724.0.ES.20261228225002.633302COCO31231798498202#0",
+   "id": "2.49.0.0.724.0.ES.20261229102713.633302COCO31231798540033#0",
    "properties": {
     "nivel": "naranja",
     "codigo": "CO",
@@ -711,7 +711,7 @@
     "zona": "Costa - Litoral oriental asturiano",
     "inicio": "2026-12-30T23:00:00Z",
     "fin": "2026-12-31T22:59:59Z",
-    "descripcion": "Mar combinada del Noroeste de 5 a 6 m aumentando a 6 a 8 m. Viento del Oeste de 50 a 61 km/h (fuerza 7).",
+    "descripcion": "Mar combinada del Noroeste de 5 a 6 m aumentando a 6 a 8 m. Viento del Oeste de 50 a 61 km/h (fuerza 7), ocasionalmente de 62 a 74 km/h (fuerza 8) de madrugada.",
     "instrucciones": "Esté preparado. Tome precauciones y manténgase informado de la predicción meteorológica más actualizada. Se pueden producir daños graves a personas y bienes, especialmente a aquellos vulnerables o en zonas expuestas al fenómeno.",
     "probabilidad": "40%-70%"
    },
@@ -873,7 +873,7 @@
   },
   {
    "type": "Feature",
-   "id": "2.49.0.0.724.0.ES.20261228225002.711501COCO31231798498202#0",
+   "id": "2.49.0.0.724.0.ES.20261229102713.711501COCO31231798540033#0",
    "properties": {
     "nivel": "naranja",
     "codigo": "CO",
@@ -1135,7 +1135,7 @@
   },
   {
    "type": "Feature",
-   "id": "2.49.0.0.724.0.ES.20261228225002.711502COCO31231798498202#0",
+   "id": "2.49.0.0.724.0.ES.20261229102713.711502COCO31231798540033#0",
    "properties": {
     "nivel": "naranja",
     "codigo": "CO",
@@ -1301,7 +1301,7 @@
   },
   {
    "type": "Feature",
-   "id": "2.49.0.0.724.0.ES.20261228225002.711504COCO31231798498202#0",
+   "id": "2.49.0.0.724.0.ES.20261229102713.711504COCO31231798540033#0",
    "properties": {
     "nivel": "naranja",
     "codigo": "CO",
@@ -1455,7 +1455,7 @@
   },
   {
    "type": "Feature",
-   "id": "2.49.0.0.724.0.ES.20261228225002.713603COCO31231798498202#0",
+   "id": "2.49.0.0.724.0.ES.20261229102713.713603COCO31231798540033#0",
    "properties": {
     "nivel": "naranja",
     "codigo": "CO",
@@ -1529,7 +1529,7 @@
   },
   {
    "type": "Feature",
-   "id": "2.49.0.0.724.0.ES.20261228225002.713601COCO31231798498202#0",
+   "id": "2.49.0.0.724.0.ES.20261229102713.713601COCO31231798540033#0",
    "properties": {
     "nivel": "naranja",
     "codigo": "CO",
